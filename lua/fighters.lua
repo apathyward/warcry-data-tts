@@ -35099,7 +35099,9 @@ return {
          {
             _id="da1d499f"
          }
-      }
+      },
+      base_size_x="50",
+      base_size_y="50"
    },
    {
       _id="13c9ffda",
@@ -35320,7 +35322,9 @@ return {
          {
             _id="401a908d"
          }
-      }
+      },
+      base_size_x="52",
+      base_size_y="90"
    },
    {
       _id="4fde59db",
@@ -35360,7 +35364,9 @@ return {
          {
             _id="da1d499f"
          }
-      }
+      },
+      base_size_x="40",
+      base_size_y="40"
    },
    {
       _id="8f22c47b",
@@ -35409,7 +35415,9 @@ return {
          {
             _id="da1d499f"
          }
-      }
+      },
+      base_size_x="40",
+      base_size_y="40"
    },
    {
       _id="598291ac",
@@ -35446,7 +35454,9 @@ return {
          {
             _id="da1d499f"
          }
-      }
+      },
+      base_size_x="35",
+      base_size_y="60"
    },
    {
       _id="f963b181",
@@ -35496,7 +35506,9 @@ return {
          {
             _id="da1d499f"
          }
-      }
+      },
+      base_size_x="52",
+      base_size_y="90"
    },
    {
       _id="3696fe73",
@@ -35536,7 +35548,9 @@ return {
          {
             _id="da1d499f"
          }
-      }
+      },
+      base_size_x="40",
+      base_size_y="40"
    },
    {
       _id="ed181f58",
@@ -35576,7 +35590,9 @@ return {
          {
             _id="da1d499f"
          }
-      }
+      },
+      base_size_x="40",
+      base_size_y="40"
    },
    {
       _id="a5a705f7",
@@ -44195,7 +44211,9 @@ return {
          {
             _id="561c2a71"
          }
-      }
+      },
+      base_size_x="32",
+      base_size_y="32"
    },
    {
       _id="bff8e66d",
@@ -44281,7 +44299,9 @@ return {
          {
             _id="561c2a71"
          }
-      }
+      },
+      base_size_x="32",
+      base_size_y="32"
    },
    {
       _id="d56f9da0",
@@ -44371,7 +44391,9 @@ return {
          {
             _id="561c2a71"
          }
-      }
+      },
+      base_size_x="50",
+      base_size_y="50"
    },
    {
       _id="4e68aa26",
@@ -44457,7 +44479,9 @@ return {
          {
             _id="561c2a71"
          }
-      }
+      },
+      base_size_x="32",
+      base_size_y="32"
    },
    {
       _id="327e5dd5",
@@ -44499,7 +44523,9 @@ return {
          {
             _id="11bbbe1a"
          }
-      }
+      },
+      base_size_x="32",
+      base_size_y="32"
    },
    {
       _id="0c480fe0",
@@ -44594,7 +44620,9 @@ return {
          {
             _id="561c2a71"
          }
-      }
+      },
+      base_size_x="32",
+      base_size_y="32"
    },
    {
       _id="e74b1f27",
@@ -44645,7 +44673,9 @@ return {
          {
             _id="561c2a71"
          }
-      }
+      },
+      base_size_x="32",
+      base_size_y="32"
    },
    {
       _id="03bbd0e8",
@@ -44686,7 +44716,9 @@ return {
          {
             _id="561c2a71"
          }
-      }
+      },
+      base_size_x="28.5",
+      base_size_y="28.5"
    },
    {
       _id="344e0cbb",
@@ -44736,7 +44768,9 @@ return {
          {
             _id="561c2a71"
          }
-      }
+      },
+      base_size_x="28.5",
+      base_size_y="28.5"
    },
    {
       _id="a599a3f6",
@@ -44838,7 +44872,9 @@ return {
          {
             _id="561c2a71"
          }
-      }
+      },
+      base_size_x="28.5",
+      base_size_y="28.5"
    },
    {
       _id="d0a977d1",
@@ -44879,7 +44915,9 @@ return {
          {
             _id="561c2a71"
          }
-      }
+      },
+      base_size_x="32",
+      base_size_y="32"
    },
    {
       _id="b85c899d",
@@ -44920,7 +44958,9 @@ return {
          {
             _id="561c2a71"
          }
-      }
+      },
+      base_size_x="28.5",
+      base_size_y="28.5"
    },
    {
       _id="1562db85",
@@ -44961,7 +45001,9 @@ return {
          {
             _id="561c2a71"
          }
-      }
+      },
+      base_size_x="28.5",
+      base_size_y="28.5"
    },
    {
       _id="a1b22ea1",
@@ -45002,7 +45044,9 @@ return {
          {
             _id="561c2a71"
          }
-      }
+      },
+      base_size_x="50",
+      base_size_y="50"
    },
    {
       _id="52112169",
@@ -45043,7 +45087,9 @@ return {
          {
             _id="561c2a71"
          }
-      }
+      },
+      base_size_x="50",
+      base_size_y="50"
    },
    {
       _id="ede35d2e",
