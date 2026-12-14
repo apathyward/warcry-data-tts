@@ -74,6 +74,8 @@ warbandUrls = {
     ["order"] = "https://steamusercontent-a.akamaihd.net/ugc/2165728609648597399/51D12271A71CF9502EBF9EFB7C10DEBC99E4D0E5/",
 },
 subfactionUrls = {
+    ["Brand's Oathbound"] = "https://steamusercontent-a.akamaihd.net/ugc/2470879827498230312/AC34AF9BEC9924E88B7AE6FAFEFCF5139A322F36/",
+    ["Saviours of Cinderfall"] = "https://steamusercontent-a.akamaihd.net/ugc/2471989238692797711/AF380F77A1BF06F078D7279F43B7C6E3FBB2FCD6/",
     ["Blackpowder's Buccaneers"] = "https://steamusercontent-a.akamaihd.net/ugc/2165728609648576275/F9D66D2CBF6FC2116BAF1913ECB3600195381B55/",
     ["Blood of the Bull"] = "https://steamusercontent-a.akamaihd.net/ugc/13794447894335350962/F4FA76E954D265C3ED458C09EBC780F223336A3C/",
     ["Borgit's Beastgrabbaz"] = "https://steamusercontent-a.akamaihd.net/ugc/14186717463757489986/F759F5602BB1B60D8F1E16949C96634282721094/",
@@ -169,6 +171,11 @@ runemarkUrls = {
     ["thrall"] = "https://steamusercontent-a.akamaihd.net/ugc/2165728609648600740/F1DF6FAD8C8BBCC5F68512705B78DF36DE40AA5E/",
     ["grimmdron"] = "https://raw.githubusercontent.com/apathyward/warcry-data-tts/main/images/pngs/bladeborn-grimmdron.png",
     ["kromdron"] = "https://raw.githubusercontent.com/apathyward/warcry-data-tts/main/images/pngs/bladeborn-kromdron.png",
+    ["grombrindal"] = "https://raw.githubusercontent.com/apathyward/warcry-data-tts/main/images/pngs/bladeborn-grombrindal.png",
+    ["monster of chaos"] = "https://raw.githubusercontent.com/apathyward/warcry-data-tts/main/images/pngs/monsters-chaotic-beasts.png",
+    ["monster of death"] = "https://raw.githubusercontent.com/apathyward/warcry-data-tts/main/images/pngs/monsters-of-death.png",
+    ["monster of destruction"] = "https://raw.githubusercontent.com/apathyward/warcry-data-tts/main/images/pngs/monsters-of-destruction.png",
+    ["monster of order"] = "https://raw.githubusercontent.com/apathyward/warcry-data-tts/main/images/pngs/monsters-of-order.png",
     ["trapper"] = "https://steamusercontent-a.akamaihd.net/ugc/2165728609648600813/F4DCF4CD9645ACD27CE521F58830E7B9D0CCDE85/",
 }
 }
