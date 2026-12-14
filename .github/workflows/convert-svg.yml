@@ -1,6 +1,7 @@
 name: Convert SVGs to PNGs
 
 on:
+  workflow_dispatch:
   push:
     paths:
       - "images/svgs/*.svg"
