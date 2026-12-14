@@ -4271,6 +4271,46 @@
       "name": "Klutcha-Grot",
       "base_size_x": "28.5",
       "base_size_y": "28.5"
+    },
+    {
+      "name": "Grell Firefist",
+      "base_size_x": "50",
+      "base_size_y": "50"
+    },
+    {
+      "name": "Cleaver",
+      "base_size_x": "40",
+      "base_size_y": "40"
+    },
+    {
+      "name": "Glutton",
+      "base_size_x": "40",
+      "base_size_y": "40"
+    },
+    {
+      "name": "Gutseer",
+      "base_size_x": "40",
+      "base_size_y": "40"
+    },
+    {
+      "name": "Hunter",
+      "base_size_x": "40",
+      "base_size_y": "40"
+    },
+    {
+      "name": "Maulbeast Cavalry",
+      "base_size_x": "52",
+      "base_size_y": "90"
+    },
+    {
+      "name": "Maulbeast Raider",
+      "base_size_x": "52",
+      "base_size_y": "90"
+    },
+    {
+      "name": "Sabrefang",
+      "base_size_x": "35",
+      "base_size_y": "60"
     }
   ],
   "ORDER": [
@@ -6921,6 +6961,84 @@
       "name": "Lord-Veritant",
       "base_size_x": "40",
       "base_size_y": "40"
+    },
+    {
+      "name": "Khazalite Holds"
+    },
+    {
+      "name": "Gotrek Gurnisson",
+      "base_size_x": "32",
+      "base_size_y": "32"
+    },
+    {
+      "name": "Ormyr",
+      "base_size_x": "32",
+      "base_size_y": "32"
+    },
+    {
+      "name": "Ashtongue",
+      "base_size_x": "50",
+      "base_size_y": "50"
+    },
+    {
+      "name": "Hjulda Drakkblud",
+      "base_size_x": "32",
+      "base_size_y": "32"
+    },
+    {
+      "name": "Thrynn",
+      "base_size_x": "32",
+      "base_size_y": "32"
+    },
+    {
+      "name": "Runewright",
+      "base_size_x": "32",
+      "base_size_y": "32"
+    },
+    {
+      "name": "Auric Runeson",
+      "base_size_x": "32",
+      "base_size_y": "32"
+    },
+    {
+      "name": "Hearthguard Berzerker",
+      "base_size_x": "32",
+      "base_size_y": "32"
+    },
+    {
+      "name": "Clangunner with Thrundok Rifle",
+      "base_size_x": "28.5",
+      "base_size_y": "28.5"
+    },
+    {
+      "name": "Clangunner with Thrundrin Shotcannon",
+      "base_size_x": "28.5",
+      "base_size_y": "28.5"
+    },
+    {
+      "name": "Clanshield",
+      "base_size_x": "28.5",
+      "base_size_y": "28.5"
+    },
+    {
+      "name": "Valayan Guardian with Runic Halberd",
+      "base_size_x": "28.5",
+      "base_size_y": "28.5"
+    },
+    {
+      "name": "Valayan Guardian with Rune Axe and Shield",
+      "base_size_x": "28.5",
+      "base_size_y": "28.5"
+    },
+    {
+      "name": "Gholem of Gazul",
+      "base_size_x": "50",
+      "base_size_y": "50"
+    },
+    {
+      "name": "Gholem of Valaya",
+      "base_size_x": "50",
+      "base_size_y": "50"
     }
   ]
 }
