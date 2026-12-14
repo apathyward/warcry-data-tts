@@ -237,7 +237,7 @@ return {
    name="Headshot",
    warband="Blacktalons",
    cost="triple",
-   description="Add the value of this ability to the damage points allocated to enemy fighters by each hit and critical hit from the next ranged attack action made by this fighter in this activation.",
+   description="Add the value of this ability to the damage points allocated to enemy fighters by each hit and critical hit from the next missile attack action made by this fighter in this activation.",
    runemarks={
       "destroyer"
    }
@@ -490,6 +490,56 @@ return {
    }
 },
 {
+   _id="3822503a",
+   name="Cruellest of Despots",
+   warband="Blood of the Bull",
+   cost="quad",
+   description="Pick up to 3 other visible friendly fighters within 6\" of this fighter that have the Helsmiths of Hashut runemark. In their next activation, each of those fighters can use a [double] ability without needing or using any ability dice. If those fighters have the Blood of the Bull runemark, those abilities have a value of 6.",
+   runemarks={
+      "hero"
+   }
+},
+{
+   _id="0de4bdf3",
+   name="Tyrannic Declarations",
+   warband="Blood of the Bull",
+   cost="double",
+   description="For the rest of the battle round, while they are within 3\" of a friendly fighter with the Hero and Blood of the Bull runemarks, friendly fighters with the Blood of the Bull runemark count as 1 additional friendly fighter when determining control of objectives. In addition, if the value of this ability is 6, add 1 to the Toughness characteristic of those fighters for the rest of the battle round.",
+   runemarks={
+      "frenzied"
+   }
+},
+{
+   _id="710ae74b",
+   name="Daemonic Vigour",
+   warband="Blood of the Bull",
+   cost="double",
+   description="Add 1 to the damage points allocated by each critical hit from the next melee attack action made by this fighter this activation. If the value of this ability is 6, add 1 to the Strength characteristic of that attack action and add 1 to the Attacks characteristic of that attack action.",
+   runemarks={
+      "brute"
+   }
+},
+{
+   _id="017c56ec",
+   name="Daemonic Blaze",
+   warband="Blood of the Bull",
+   cost="double",
+   description="Pick an enemy fighter that had any damage points allocated to them by this fighter this activation. That fighter cannot use reactions for the rest of the battle round. In addition, if the value of this ability is 6, that fighter cannot use abilities for the rest of the battle round.",
+   runemarks={
+      "scout"
+   }
+},
+{
+   _id="a55ebfe2",
+   name="Tenacious and Cowardly",
+   warband="Blood of the Bull",
+   cost="double",
+   description="The next time this battle round that this fighter is taken down, all remaining damage points that would be allocated to them are ignored, then remove 1 damage point allocated to this fighter. If the value of this ability is 6, remove D3 damage points allocated to this fighter instead.",
+   runemarks={
+      "minion"
+   }
+},
+{
    _id="d0d1290a",
    name="Beast Spirit Ju-ju",
    warband="Bonesplitterz",
@@ -678,7 +728,7 @@ return {
    name="Unleashing His Fury",
    warband="Brethren of the Bolt",
    cost="quad",
-   description="This fighter makes a bonus ranged attack action. When that attack action is made, you can pick another friendly fighter that is visible to the attacker to be part of a chain. Then, you can pick a third friendly fighter that is within 6\" of and visible to the second fighter to be the next part of the chain, and so on. Once the last fighter in the chain is picked, you can measure the range of that bonus attack action from the last fighter in the chain. Add 1 to the Attacks, Strength and Damage characteristics of that weapon for each fighter in the chain. Each fighter in the chain must have the Brethren of the Bolt runemark.",
+   description="This fighter makes a bonus missile attack action. When that attack action is made, you can pick another friendly fighter that is visible to the attacker to be part of a chain. Then, you can pick a third friendly fighter that is within 6\" of and visible to the second fighter to be the next part of the chain, and so on. Once the last fighter in the chain is picked, you can measure the range of that bonus attack action from the last fighter in the chain. Add 1 to the Attacks, Strength and Damage characteristics of that weapon for each fighter in the chain. Each fighter in the chain must have the Brethren of the Bolt runemark.",
    runemarks={
 
    }
@@ -810,7 +860,7 @@ return {
    name="Take Aim!",
    warband="Cities of Sigmar: Castelite Hosts",
    cost="triple",
-   description="Until the end of the battle round, add 1 to the damage points allocated by each critical hit from ranged attack actions made by friendly fighters with both the Cities of Sigmar: Castelite Hosts faction runemark and the Elite runemark while they are within 6\" of this fighter.",
+   description="Until the end of the battle round, add 1 to the damage points allocated by each critical hit from missile attack actions made by friendly fighters with both the Cities of Sigmar: Castelite Hosts faction runemark and the Elite runemark while they are within 6\" of this fighter.",
    runemarks={
       "hero",
       "elite"
@@ -1047,7 +1097,7 @@ return {
    name="Raking Fire",
    warband="Cities of Sigmar: Dispossessed",
    cost="triple",
-   description="Until the end of the battle round, add half the value of this ability (rounding up) to the Strength characteristic of ranged attack actions made by this fighter.",
+   description="Until the end of the battle round, add half the value of this ability (rounding up) to the Strength characteristic of missile attack actions made by this fighter.",
    runemarks={
       "trapper"
    }
@@ -1437,7 +1487,7 @@ return {
    name="Swift Attacker",
    warband="Darkoath",
    cost="double",
-   description="This ability can only be used after an activation in which this fighter used a move action and that move ended within 1\" of an enemy fighter. This fighter makes a bonus ranged attack action that must target an enemy fighter within 1\" of them. If this fighter is favoured, add the value of this ability to the damage points allocated by each hit and critical hit from that ranged attack action.",
+   description="This ability can only be used after an activation in which this fighter used a move action and that move ended within 1\" of an enemy fighter. This fighter makes a bonus missile attack action that must target an enemy fighter within 1\" of them. If this fighter is favoured, add the value of this ability to the damage points allocated by each hit and critical hit from that missile attack action.",
    runemarks={
       "scout"
    }
@@ -1497,7 +1547,7 @@ return {
    name="Uncanny Shot",
    warband="Darkoath",
    cost="triple",
-   description="Until the end of this fighter's activation, add half the value of this ability (rounding up) to the Attacks characteristic of ranged attack actions made by this fighter. While this fighter is favoured and/or targeting an enemy fighter within 1\" of a friendly Gunnar Brand, add the value of this ability to the Attacks characteristic of ranged attack actions made by this fighter instead.",
+   description="Until the end of this fighter's activation, add half the value of this ability (rounding up) to the Attacks characteristic of missile attack actions made by this fighter. While this fighter is favoured and/or targeting an enemy fighter within 1\" of a friendly Gunnar Brand, add the value of this ability to the Attacks characteristic of missile attack actions made by this fighter instead.",
    runemarks={
       "agile"
    }
@@ -2199,166 +2249,10 @@ return {
    name="Eye Shred",
    warband="Flesh-eater Courts",
    cost="triple",
-   description="Pick a visible enemy fighter that was allocated any damage points this activation by any of this fighter’s missile attack actions to be the target. Give that target a Grype token. That target cannot score critical hits for the rest of the battle round while they have that token (hit rolls that would be critical hits score hits instead). If any damage points allocated to a fighter with a Grype token would be removed, remove that Grype token instead. There cannot be more than one enemy fighter with a friendly Grype token on the battlefield.",
+   description="Pick a visible enemy fighter that was allocated any damage points this activation by any of this fighter's missile attack actions to be the target. Give that target a Grype token. That target cannot score critical hits while they have that token (hit rolls that would be critical hits score hits instead). If any damage points allocated to a fighter with a Grype token would be removed, remove that Grype token instead. There cannot be more than one enemy fighter with a friendly Grype token on the battlefield.",
    runemarks={
       "hero",
       "trapper"
-   }
-},
-{
-   _id="7fd8398d",
-   name="Encase in Molten Rock",
-   warband="Fyreslayers",
-   cost="double",
-   description="The next time this fighter makes an attack action in this activation, subtract half the value of this ability (rounding up) from the Move characteristic of the target fighter (to a minimum of 1) until the end of the battle round.",
-   runemarks={
-      "frenzied"
-   }
-},
-{
-   _id="e8fe0845",
-   name="Fyresteel Throwing Axe",
-   warband="Fyreslayers",
-   cost="double",
-   description="Pick a visible enemy fighter within 6\" of this fighter and roll 2 dice. For each roll of 4-5, allocate 1 damage point to that fighter. For each roll of 6, allocate a number of damage points to that fighter equal to the value of this ability.",
-   runemarks={
-
-   }
-},
-{
-   _id="bd3f9bdd",
-   name="Lodge Leader",
-   warband="Fyreslayers",
-   cost="double",
-   description="Until the end of the battle round, add 1 to the Strength characteristic of melee attack actions made by visible friendly fighters while they are within 6\" of this fighter.",
-   runemarks={
-      "hero",
-      "brute"
-   }
-},
-{
-   _id="f9471479",
-   name="Masterflame Rune",
-   warband="Fyreslayers",
-   cost="reaction",
-   description="A fighter can make this reaction when a friendly fighter is taken down. Until the end of the battle round, add 1 to the damage points allocated to enemy fighters by each hit and critical hit from melee attack actions made by friendly fighters while they are within 6\" of this fighter.",
-   runemarks={
-      "hero",
-      "terrifying"
-   }
-},
-{
-   _id="9986b64c",
-   name="Relentless Zeal",
-   warband="Fyreslayers",
-   cost="double",
-   description="Add 3 to the Move characteristic of the next move action made by this fighter in this activation.",
-   runemarks={
-
-   }
-},
-{
-   _id="fff4a629",
-   name="Runic Empowerment",
-   warband="Fyreslayers",
-   cost="double",
-   description="Pick a visible friendly fighter within 3\" of this fighter. Until the end of the battle round, add the value of this ability to the Strength characteristic of the next melee attack action made by that fighter.",
-   runemarks={
-      "hero",
-      "mystic"
-   }
-},
-{
-   _id="bd63f7d0",
-   name="Volcano's Call",
-   warband="Fyreslayers",
-   cost="double",
-   description="Pick a visible enemy fighter on the battlefield floor within 12\" of this fighter and roll a number of dice equal to the value of this ability. For each roll of 4-5, allocate 1 damage point to that fighter. For each roll of 6, allocate 2 damage points to that fighter.",
-   runemarks={
-      "hero",
-      "priest"
-   }
-},
-{
-   _id="7971a824",
-   name="Duty Unto Death",
-   warband="Fyreslayers",
-   cost="triple",
-   description="A fighter can only use this ability if they have 5 or more damage points allocated to them. This fighter makes a bonus move action. Then, they can make a bonus attack action.",
-   runemarks={
-      "warrior"
-   }
-},
-{
-   _id="5adfeed4",
-   name="Honour Our Oaths",
-   warband="Fyreslayers",
-   cost="triple",
-   description="A fighter can only use this ability if an enemy fighter has been taken down by an attack action made by them this activation. Until the end of the battle round, add 1 to the Attacks characteristic of melee attack actions made by visible friendly fighters while they are within 6\" of this fighter.",
-   runemarks={
-      "hero"
-   }
-},
-{
-   _id="b8932927",
-   name="Icon of Grimnir",
-   warband="Fyreslayers",
-   cost="triple",
-   description="Until the end of the battle round, add half the value of this ability (rounding up) to the Toughness characteristic of friendly fighters while they are within 3\" of this fighter.",
-   runemarks={
-      "hero",
-      "icon-bearer"
-   }
-},
-{
-   _id="9e8dde65",
-   name="Slingshield Charge",
-   warband="Fyreslayers",
-   cost="triple",
-   description="Until the end of this fighter's activation, the next time this fighter finishes a move action within 1\" of an enemy fighter, pick a visible enemy fighter within 1\" of this fighter. Allocate a number of damage points to that fighter equal to the value of this ability.",
-   runemarks={
-      "bulwark"
-   }
-},
-{
-   _id="0ef93182",
-   name="Battle Fury",
-   warband="Fyreslayers",
-   cost="quad",
-   description="Until the end of the battle round, add the value of this ability to the Move characteristic of this fighter. In addition, this fighter makes a bonus move action. Then, they can make a bonus attack action.",
-   runemarks={
-      "hero",
-      "berserker"
-   }
-},
-{
-   _id="8d633d3b",
-   name="Unleash Runic Fury",
-   warband="Fyreslayers",
-   cost="quad",
-   description="Until the end of this fighter's activation, add the value of this ability to the Attacks characteristic of melee attack actions made by this fighter.",
-   runemarks={
-
-   }
-},
-{
-   _id="18341dd4",
-   name="Gathered Heroes",
-   warband="Fyreslayers",
-   cost="reaction",
-   description="A fighter can make this reaction after an enemy fighter finishes a move action visible to this fighter and within 3\" of this fighter. Pick another friendly fighter within 3\" of this fighter. That fighter makes a bonus move action. After that move action that fighter must be within 1\" of the enemy fighter that made the move action.",
-   runemarks={
-
-   }
-},
-{
-   _id="8c393095",
-   name="Lodge-fire Blaze",
-   warband="Fyreslayers",
-   cost="triple",
-   description="Pick a visible enemy fighter within 3\" of this fighter and roll 6 dice. For each roll of 4+, allocate 1 damage point to that fighter. If that fighter has a Wounds characteristic of 25 or more, for each roll of 3+, allocate a number of damage points to that fighter equal to half the value of this ability (rounding up) instead.",
-   runemarks={
-      "destroyer"
    }
 },
 {
@@ -2669,7 +2563,7 @@ return {
    name="Can't Catch Us!",
    warband="Gloomspite Gitz",
    cost="double",
-   description="A fighter can only use this ability if they have made one or more ranged attack actions this activation. This fighter makes a bonus move action of a number of inches equal to the value of this ability.",
+   description="A fighter can only use this ability if they have made one or more missile attack actions this activation. This fighter makes a bonus move action of a number of inches equal to the value of this ability.",
    runemarks={
       "scout"
    }
@@ -3199,6 +3093,166 @@ return {
    }
 },
 {
+   _id="6924f3f4",
+   name="Disposable Lackeys",
+   warband="Helsmiths of Hashut",
+   cost="reaction",
+   description="A friendly fighter with the Helsmiths of Hashut and Warrior runemarks can make this reaction after they are targeted by an attack action but before the hit rolls are made. Pick a friendly Hobgrot Vandal that is visible to the attacker and within 3\" of the fighter making this reaction. Remove that Hobgrot Vandal from the battlefield and set them up again within 1\" of the fighter making this reaction and as near as possible to the attacker. That Hobgrot Vandal is now the target of that attack action.",
+   runemarks={
+      "warrior"
+   }
+},
+{
+   _id="0dd03c5b",
+   name="Black-hearted Conqueror",
+   warband="Helsmiths of Hashut",
+   cost="double",
+   description="Pick up to 3 visible friendly fighters with the Helsmiths of Hashut runemark. Those fighters can each immediately make a bonus move action of up to 3\".",
+   runemarks={
+      "champion"
+   }
+},
+{
+   _id="3e37b5d1",
+   name="Daemonsmithing",
+   warband="Helsmiths of Hashut",
+   cost="double",
+   description="Pick a visible fighter (friendly or enemy) within 8\" of this fighter. If you picked an enemy fighter, subtract 2 from their Toughness characteristic for the rest of the battle round. If you picked a friendly fighter that does not have the Terrifying runemark, add 2 to their Toughness characteristic for the rest of the battle round. If you picked a friendly fighter that has the Terrifying runemark, remove 3 damage points allocated to them.",
+   runemarks={
+      "mystic"
+   }
+},
+{
+   _id="a6df4115",
+   name="Leave the Land in Ruin",
+   warband="Helsmiths of Hashut",
+   cost="double",
+   description="Pick each obstacle within 3\" of this fighter that is touching the battlefield floor and that does not have a desolation token. Give each of those obstacles a desolation token.",
+   runemarks={
+      "warrior"
+   }
+},
+{
+   _id="d5f8beef",
+   name="Scorched Remains",
+   warband="Helsmiths of Hashut",
+   cost="double",
+   description="Pick an enemy fighter that was allocated any damage points by this fighter's missile attack actions this activation. That enemy fighter cannot use abilities for the rest of the battle round.",
+   runemarks={
+      "destroyer"
+   }
+},
+{
+   _id="e5ab61fc",
+   name="Disciplined March",
+   warband="Helsmiths of Hashut",
+   cost="double",
+   description="For the rest of this fighter's activation, add 2 to their Move characteristic and they can make move actions even if they are within 1\" of an enemy fighter.",
+   runemarks={
+      "bulwark"
+   }
+},
+{
+   _id="45a4deed",
+   name="Sacred Gong",
+   warband="Helsmiths of Hashut",
+   cost="double",
+   description="Remove all friendly gong carrier tokens from the battlefield, then give this fighter a gong carrier token. For the rest of the battle round, add 1 to the Attacks characteristic of melee attack actions made by friendly fighters with the Helsmiths of Hashut and Warrior runemarks while they are within 12\" of a friendly fighter with a gong carrier token.",
+   runemarks={
+      "icon-bearer"
+   }
+},
+{
+   _id="5f793230",
+   name="Daemonic Furnace Heat",
+   warband="Helsmiths of Hashut",
+   cost="double",
+   description="For the rest of the battle round, subtract 1 from the Attacks characteristic of melee attack actions made by visible enemy fighters while they are within 3\" of this fighter.",
+   runemarks={
+      "terrifying"
+   }
+},
+{
+   _id="b8f60935",
+   name="Furnace Blessing",
+   warband="Helsmiths of Hashut",
+   cost="triple",
+   description="Pick a visible friendly fighter. For the rest of the battle round, add 1 to the Attacks and Strength characteristics of attack actions made by that fighter.",
+   runemarks={
+      "priest"
+   }
+},
+{
+   _id="d5186454",
+   name="Hateful Hail",
+   warband="Helsmiths of Hashut",
+   cost="triple",
+   description="You can count 1 hit from the next missile attack action made by this fighter as a critical hit instead.",
+   runemarks={
+      "elite"
+   }
+},
+{
+   _id="3242d9b7",
+   name="Crush the Unworthy",
+   warband="Helsmiths of Hashut",
+   cost="triple",
+   description="This fighter can only use this ability during their activation after they make a move action that ends within 1\" of any enemy fighters. This fighter can make a bonus move action of up to 8\". This move action can pass through enemy models and must end within 1\" of an enemy fighter. In addition, add 1 to the Attacks characteristic of melee attack actions made by this fighter this activation.",
+   runemarks={
+      "ferocious"
+   }
+},
+{
+   _id="76b41b0d",
+   name="Zealous Counter-attack",
+   warband="Helsmiths of Hashut",
+   cost="triple",
+   description="For the rest of this fighter's activation, if they made a move action this activation, add 1 to the critical hit roll (to a maximum of 6) from melee attack actions made by this fighter if the target is within 1\" of another friendly fighter with the Helsmiths of Hashut and Warrior runemarks.",
+   runemarks={
+      "berserker"
+   }
+},
+{
+   _id="e33bb417",
+   name="Daemonic Empowerment",
+   warband="Helsmiths of Hashut",
+   cost="quad",
+   description="This fighter is treated as having had 3 daemonic power points spent on them for the rest of the activation.",
+   runemarks={
+      "warrior"
+   }
+},
+{
+   _id="909ee7a4",
+   name="The Endless Hunt",
+   warband="Heralds of Kurnoth",
+   cost="double",
+   description="For the rest of the battle round, if this fighter makes a bonus move action as a result of the 'Herald's Pride' or 'Precision Volley' ability, they can move 6\" instead of 3\" and they can pass through enemy fighters when they do so.",
+   runemarks={
+      "hero"
+   }
+},
+{
+   _id="79d3f3ff",
+   name="Herald's Pride",
+   warband="Heralds of Kurnoth",
+   cost="double",
+   description="Another friendly fighter with the Heralds of Kurnoth runemark can make a bonus move action of 3\". Then, if the next melee attack action made by this fighter this activation scores any hits or critical hits, allocate a number of damage points to that enemy fighter equal to the value of this ability, or allocate 6 damage points instead if a friendly fighter with the Hero and Heralds of Kurnoth runemarks is within 1\" of that enemy fighter.",
+   runemarks={
+      "brute"
+   }
+},
+{
+   _id="bedcec7d",
+   name="Precision Volley",
+   warband="Heralds of Kurnoth",
+   cost="double",
+   description="Another friendly fighter with the Heralds of Kurnoth runemark can make a bonus move action of 3\". Then, add 1 to the Attacks characteristic of the next missile attack action made by this fighter this activation and that attack action can target enemy fighters within 1\" of any friendly fighters. If a friendly fighter with the Hero and Heralds of Kurnoth runemarks is within 1\" of that enemy fighter, that attack action scores critical hits on a 5+.",
+   runemarks={
+      "scout"
+   }
+},
+{
    _id="68f565a2",
    name="Explosive Bolts",
    warband="Hexbane's Hunters",
@@ -3206,6 +3260,36 @@ return {
    description="After the next missile attack action made by this fighter in this activation, if it scored one or more hits, allocate a number of damage points to each other fighter within 3\" of the target equal to half the value of this ability (rounding up).",
    runemarks={
       "brute"
+   }
+},
+{
+   _id="a050c36f",
+   name="Arcane Expertise",
+   warband="Hollow Blades",
+   cost="triple",
+   description="Pick another visible friendly fighter with the Hollow Blades and Hero runemarks within 6\" of this fighter. That other fighter can use the 'Rush', 'Onslaught' or 'Respite' abilities once during their next activation this battle round without needing or using any ability dice. That ability does not count towards the number of abilities that fighter can use in that activation.",
+   runemarks={
+      "mystic"
+   }
+},
+{
+   _id="d40af71f",
+   name="Graceful Killer",
+   warband="Hollow Blades",
+   cost="triple",
+   description="Pick an enemy fighter within 3\" of this fighter. Place this fighter within 1\" of that enemy fighter. After this fighter's final action this activation, you can pick a point within 3\" of this fighter. Place this fighter as near as possible to that point and more than 1\" from all enemy fighters.",
+   runemarks={
+      "brute"
+   }
+},
+{
+   _id="28b9f2d0",
+   name="Spirit Guidance",
+   warband="Hollow Blades",
+   cost="quad",
+   description="Pick 1 of the following effects:\n\n• Add 1 to the Attacks and Damage characteristics of this fighter's melee weapons until the end of their activation.\n\n• Add 3 to this fighter's Move characteristic until the end of their activation and this fighter has the Fly unemark until the end of their activation.",
+   runemarks={
+      "terrifying"
    }
 },
 {
@@ -3824,7 +3908,7 @@ return {
    cost="double",
    description="Until the end of the battle round, friendly fighters with the Hero runemark and the Jaws of Itzl runemark cannot be targeted while they are within 1\" of this fighter.",
    runemarks={
-      "warrior"
+      "bulwark"
    }
 },
 {
@@ -3845,6 +3929,26 @@ return {
    description="This fighter makes a bonus attack action.  In addition, add 1 to the Attacks and Strength characteristics of that attack action.",
    runemarks={
       "hero"
+   }
+},
+{
+   _id="e40d6c52",
+   name="Eruption of Hate",
+   warband="Kamandora's Blades",
+   cost="double",
+   description="For the rest of the battle round, add 1 to the Attacks characteristic of melee attack actions used by friendly fighters with the Kamandora's Blades runemark for each enemy fighter that is bleeding out.",
+   runemarks={
+      "hero"
+   }
+},
+{
+   _id="ba5487b3",
+   name="Bleed 'Em Slow",
+   warband="Kamandora's Blades",
+   cost="double",
+   description="Pick each enemy fighter that was allocated any damage points by this fighter's attack actions this activation. That fighter is bleeding out. At the start of each battle round, after the initiative roll, allocate D3 damage points to each enemy fighter that is bleeding out.",
+   runemarks={
+
    }
 },
 {
@@ -4068,6 +4172,267 @@ return {
    description="Enemy fighters cannot use abilities or reactions until the next time a friendly fighter activates this battle round or until the end of the battle round, whichever comes first.",
    runemarks={
       "icon-bearer"
+   }
+},
+{
+   _id="f4be9af4",
+   name="Light Endrinpack",
+   warband="Kharadron Overlords",
+   cost="double",
+   description="This fighter makes a bonus move action of 3\". If they are within 1\" of any enemy fighters, they instead make a bonus move action of 10\" and can pass through enemy fighters when they do so.",
+   runemarks={
+      "bulwark"
+   }
+},
+{
+   _id="5e082dc1",
+   name="Spotter's Flaregun",
+   warband="Kharadron Overlords",
+   cost="double",
+   description="Pick an enemy fighter or objective within 6\" of this fighter to be the target. For the rest of the battle round, subtract 1 from the Toughness of enemy fighters while they are within 3\" of and visible to the target.",
+   runemarks={
+      "warrior"
+   }
+},
+{
+   _id="e138c8de",
+   name="Protection of the Void",
+   warband="Kharadron Overlords",
+   cost="triple",
+   description="This unit cannot be affected by enemy abilities until the start of their next activation. In addition, for the rest of the battle round, add 2 to the Damage characteristics of this unit's attack actions if the target has the Mystic and/or Priest runemarks.",
+   runemarks={
+      "hero",
+      "champion"
+   }
+},
+{
+   _id="75faf65d",
+   name="Remember the Fallen",
+   warband="Khazalite Holds",
+   cost="reaction",
+   description="A fighter can make this reaction after they are targeted by an attack action and after the hit rolls are made. If they are taken down by that attack action and it is not the final battle round, you gain 1 additional wild dice at the start of the next initiative phase. If they are taken down by that attack action and it is the final battle round, you immediately gain a [double] with a value of 4.",
+   runemarks={
+
+   }
+},
+{
+   _id="202488ac",
+   name="Reclaim the Karaks",
+   warband="Khazalite Holds",
+   cost="double",
+   description="For the rest of the battle round, this fighter counts as 1 additional fighter when determining which player controls an objective.",
+   runemarks={
+
+   }
+},
+{
+   _id="4b462ac3",
+   name="Book of Fallen Holds",
+   warband="Khazalite Holds",
+   cost="double",
+   description="For the rest of the battle round, each time a friendly fighter with the Kromdron runemark makes a move action while they are within 6\" of this fighter, you can add 3 to that fighter's Move characteristic, but they must finish that move action within 2\" of an enemy fighter.",
+   runemarks={
+      "kromdron",
+      "champion"
+   }
+},
+{
+   _id="e1046277",
+   name="Tough as Stone",
+   warband="Khazalite Holds",
+   cost="double",
+   description="For the rest of the battle round, subtract 1 from the damage points allocated by each critical hit (to a minimum of 1) from attack actions that target this fighter. In addition, if the value of this ability is 4+, subtract 1 from the damage points allocated by each hit (to a minimum of 1) from attack actions that target this fighter.",
+   runemarks={
+      "kromdron",
+      "warrior"
+   }
+},
+{
+   _id="627b9fe5",
+   name="Thrundok Hail",
+   warband="Khazalite Holds",
+   cost="double",
+   description="Pick an enemy fighter that had any damage points allocated to it by missile attack actions made by this fighter this battle round. For the rest of the battle round, subtract 1 from that fighter's Move characteristic (to a minimum of 1). If the value of this ability is 4+, subtract 2 from that fighter's Move characteristic instead.",
+   runemarks={
+      "kromdron",
+      "trapper"
+   }
+},
+{
+   _id="791c0e77",
+   name="Blasted and Dazed",
+   warband="Khazalite Holds",
+   cost="double",
+   description="Pick an enemy fighter that had any damage points allocated to it by missile attack actions made by this fighter this battle round. That fighter makes a bonus move action of D3\" directly away from this fighter, as if they were jumping. When doing so, they can move away from enemy fighters within 1\" at the start of that move action and must move as far as possible. If the value of this ability is 4+, the distance of that bonus move action is 3\" instead.",
+   runemarks={
+      "kromdron",
+      "scout"
+   }
+},
+{
+   _id="793243c3",
+   name="Warriors of the Hearth",
+   warband="Khazalite Holds",
+   cost="double",
+   description="Pick an enemy fighter within 2\" of this fighter. Allocate D3 damage points to that fighter. Add 3 to the roll if the value of this ability is 4+ or if this fighter made a move action this battle round.",
+   runemarks={
+      "kromdron",
+      "berserker"
+   }
+},
+{
+   _id="c9b0fd90",
+   name="Protection of Valaya",
+   warband="Khazalite Holds",
+   cost="double",
+   description="For the rest of the battle round, each time a damage point is allocated to a friendly fighter with the Kromdron runemark while they are within 6\" of this fighter, make a hearth defender roll of D6. On a 6+, ignore that damage point. In addition, if the value of this ability is 4+, add 1 to hearth defender rolls made for friendly fighters while they are within 6\" of this fighter for the rest of the battle round.",
+   runemarks={
+      "kromdron",
+      "bulwark"
+   }
+},
+{
+   _id="23f7ad41",
+   name="Armour-crushing Swings",
+   warband="Khazalite Holds",
+   cost="double",
+   description="Pick each enemy fighter within 1\" of this fighter. For each enemy fighter picked, your opponent must pick 1 of these effects:\n\n• Sidestep: Subtract 1 from hit rolls for attack actions made by that enemy fighter for the rest of the battle round.\n\n• Meet the Blow Head On: Add 1 to the Attacks characteristic of melee attack actions made by this fighter that target that enemy fighter.",
+   runemarks={
+      "sentience",
+      "terrifying"
+   }
+},
+{
+   _id="fd720688",
+   name="Shield Strike",
+   warband="Khazalite Holds",
+   cost="double",
+   description="Pick an enemy fighter within 1\" of this fighter that has not activated this battle round. That fighter cannot be activated until each other fighter in the same warband has been activated this battle round. In addition, if the value of this ability is 4+, that fighter cannot make disengage actions for the rest of the battle round.",
+   runemarks={
+      "sentience",
+      "bulwark"
+   }
+},
+{
+   _id="850220d7",
+   name="Molten Rockbolts",
+   warband="Khazalite Holds",
+   cost="double",
+   description="Pick an enemy fighter that had any damage points allocated to it by missile attack actions made by this fighter this battle round. Subtract 1 from the Strength characteristic of attack actions made by that fighter for the rest of the battle round. If the value of this ability is 4+, subtract 2 from the Strength characteristic instead.",
+   runemarks={
+      "grimmdron",
+      "bulwark"
+   }
+},
+{
+   _id="50992603",
+   name="Volcanic Wrath",
+   warband="Khazalite Holds",
+   cost="double",
+   description="For the rest of the battle round, if this fighter is taken down, before removing them from play, pick a visible enemy fighter within 2\" of this fighter and roll a number of dice equal to the value of this ability. For each 4+, allocate 3 damage points to that enemy fighter.",
+   runemarks={
+      "grimmdron",
+      "berserker"
+   }
+},
+{
+   _id="509f705b",
+   name="Rhythmic Hammering",
+   warband="Khazalite Holds",
+   cost="triple",
+   description="First, pick 1 of these effects:\n\n• Rune of Courage: Pick a visible friendly fighter with the Kromdron runemark within 3\" of this fighter. Add 1 to the Strength characteristic of melee attack actions made by that fighter for the rest of the battle round. This effect is cumulative.\n\n• Rune of the Furnace: Allocate 1 damage point to each visible enemy fighter within 3\" of this fighter.\n\n• Rune of Dismay: Pick a visible enemy fighter within 3\" of this fighter that has not been picked to be the target of this effect this battle round. Subtract 1 from the Attacks characteristic of attack actions made by that fighter for the rest of the battle round.\n\nSecond, you can make a rhythmic hammering roll of D6 and add the value of this ability to the roll.\n\nOn a roll of 6+, carry out the first and second steps again. Each time you do so, for the rest of the battle round, add 3\" to the range of the effects above, add 3\" to the Range characteristic of this fighter's Blast weapon and subtract 1 from rhythmic hammering rolls made for this fighter. These modifiers are cumulative.",
+   runemarks={
+      "kromdron",
+      "mystic"
+   }
+},
+{
+   _id="5e6fb0a6",
+   name="Drothwrangler",
+   warband="Khazalite Holds",
+   cost="triple",
+   description="Pick a friendly fighter with the Beast runemark. That fighter can make a bonus move action and must finish that move action nearer to this fighter. Then, that fighter can make a bonus attack action that must target the nearest enemy fighter to this fighter. If that bonus attack action is a missile attack action, it can target the nearest enemy fighter to this fighter even if that enemy fighter is within 1\" of this fighter.",
+   runemarks={
+      "grimmdron",
+      "trapper"
+   }
+},
+{
+   _id="e2afc749",
+   name="Relentless Wrath",
+   warband="Khazalite Holds",
+   cost="triple",
+   description="This fighter makes a bonus move action. Then, they can make a bonus attack action. Then, if the value of this ability is 6+, they can make another bonus move action or bonus attack action.",
+   runemarks={
+      "grimmdron",
+      "frenzied"
+   }
+},
+{
+   _id="5e224446",
+   name="Grimnir's Resolve",
+   warband="Khazalite Holds",
+   cost="triple",
+   description="For the rest of the battle round, the first time a friendly fighter with the Grimmdron runemark that is within 6\" of this fighter is taken down by a melee attack action, before removing that fighter from play, that fighter can make a melee attack action that must target the attacking fighter.",
+   runemarks={
+      "grimmdron",
+      "icon-bearer"
+   }
+},
+{
+   _id="86b38740",
+   name="Magmic Passage",
+   warband="Khazalite Holds",
+   cost="triple",
+   description="For the rest of the battle round, add 1 to the Move characteristic of friendly fighters with the Grimmdron runemark. If the value of this ability is 4+, add 2 to their Move characteristic instead.",
+   runemarks={
+      "grimmdron",
+      "priest"
+   }
+},
+{
+   _id="21dfd73d",
+   name="Dauntless Assault",
+   warband="Khazalite Holds",
+   cost="triple",
+   description="Pick a visible friendly fighter with the Grimmdron runemark that has not activated this battle round and is within 6\" of this fighter. That fighter can make up to 2 bonus move actions or attack actions in any combination. If the value of this ability is 4+, you can pick a fighter that has activated this battle round.",
+   runemarks={
+      "grimmdron",
+      "hero",
+      "elite"
+   }
+},
+{
+   _id="2850a2ec",
+   name="Commanding Presence",
+   warband="Khazalite Holds",
+   cost="triple",
+   description="For the rest of the battle round, while this fighter is within 2\" of any enemy fighters, add 1 to the Attacks characteristic of attack actions made by visible friendly fighters with the Grimmdron runemark while they are within 6\" of this fighter. If the visible friendly fighter also has the Hero and Elite runemarks, add 3 to the Attacks characteristic of attack actions made by that fighter instead.",
+   runemarks={
+      "grimmdron",
+      "hero",
+      "brute"
+   }
+},
+{
+   _id="561c2a71",
+   name="Honour the Ancestors!",
+   warband="Khazalite Holds",
+   cost="quad",
+   description="Pick another friendly fighter that has been taken down. This fighter can use 1 ability that the other friendly fighter could use, even if this fighter does not have the required runemarks.",
+   runemarks={
+
+   }
+},
+{
+   _id="11bbbe1a",
+   name="Fight Shoulder to Shoulder",
+   warband="Khazalite Holds",
+   cost="quad",
+   description="Pick a visible friendly fighter with the Kromdron runemark that has not activated this battle round and is within 6\" of this fighter. That fighter can make up to 2 bonus move actions or attack actions in any combination. If the value of this ability is 4+, you can pick a fighter that has activated this battle round.",
+   runemarks={
+      "kromdron",
+      "destroyer"
    }
 },
 {
@@ -4874,137 +5239,143 @@ return {
    }
 },
 {
-   _id="8e24e130",
-   name="Bloodgruel",
+   _id="b353efb0",
+   name="Almighty Shove",
    warband="Ogor Mawtribes",
-   cost="double",
-   description="Remove a number of damage points from this fighter up to the value of this ability.",
+   cost="reaction",
+   description="A fighter that does not have the Beast runemark can make this reaction after an enemy fighter ends their activation within 1\" of them. Pick a point within 3\" of that enemy fighter. That enemy fighter makes a bonus move action of 3\", as if they were jumping, and must finish that move action touching that point. When doing so, they can move away from enemy fighters within 1\" at the start of that move action. If that fighter finishes that move action within 1\" of another friendly fighter with the Ogor Mawtribes runemark, that other friendly fighter can make a bonus melee attack action that must target that enemy fighter.",
    runemarks={
-      "mystic",
-      "hero"
+
    }
 },
 {
-   _id="ac53eae6",
-   name="Bounding Leaps",
+   _id="b10b560d",
+   name="Extort Payment",
    warband="Ogor Mawtribes",
    cost="double",
-   description="A fighter can only use this ability if there is a visible enemy fighter within 6\" of them. This fighter makes a bonus move action and must finish closer to the closest visible enemy fighter than they were at the start of that move action.",
+   description="Your opponent must pick 1 of the following:\n\n• Refuse Payment: For the rest of this fighter's activation, add 2 to the Attacks characteristic of missile attack actions made by this fighter with a weapon with a Ranged Weapon runemark.\n\n• Pay Up: Your opponent does not receive any wild dice at the start of the next initiative phase. You gain 1 additional wild dice at the start of the next initiative phase. If it is the final battle round, you gain a [double] with a value of 1 instead.",
+   runemarks={
+      "scout"
+   }
+},
+{
+   _id="2d4153c5",
+   name="Wall of Meat",
+   warband="Ogor Mawtribes",
+   cost="double",
+   description="For the rest of the battle round, this fighter counts as 2 additional fighters when determining which player controls an objective.",
+   runemarks={
+      "warrior"
+   }
+},
+{
+   _id="07a48757",
+   name="Down to the Ironguts",
+   warband="Ogor Mawtribes",
+   cost="double",
+   description="Add 1 to the Strength and Damage characteristics of melee attack actions made by this fighter this activation.",
+   runemarks={
+      "elite"
+   }
+},
+{
+   _id="0425c24a",
+   name="Relentless Predator",
+   warband="Ogor Mawtribes",
+   cost="double",
+   description="This fighter can make move actions even if they are within 1\" of an enemy fighter.",
+   runemarks={
+      "ferocious"
+   }
+},
+{
+   _id="c25e80ef",
+   name="Arcane Appetite",
+   warband="Ogor Mawtribes",
+   cost="double",
+   description="For the rest of the battle round, each time an enemy fighter within 6\" of this fighter uses an ability, roll a dice. On a roll of 3+, at the start of the next initiative phase, you gain 1 additional wild dice.",
+   runemarks={
+      "terrifying"
+   }
+},
+{
+   _id="caa55baf",
+   name="Arcane Contortions",
+   warband="Ogor Mawtribes",
+   cost="double",
+   description="For the rest of the battle round, enemy fighters within 6\" of this fighter cannot use abilities or reactions.",
+   runemarks={
+      "mystic"
+   }
+},
+{
+   _id="ee97ec8b",
+   name="Bull Charge",
+   warband="Ogor Mawtribes",
+   cost="triple",
+   description="Fighters with the Beast runemark cannot use this ability. This fighter can make a bonus move action of 3\". The next time this activation that this fighter finishes a move action within 1\" of an enemy fighter, you can pick a visible enemy fighter within 1\" of this fighter. If you do so, pick a point within 3\" of that enemy fighter. That enemy fighter makes a bonus move action of 3\", as if they were jumping, and must finish that move action further away from this fighter and touching that point. When doing so, they can move away from enemy fighters within 1\" at the start of that move action. If that fighter finishes that move action within 1\" of another friendly fighter with the Ogor Mawtribes runemark, that other friendly fighter can make a bonus melee attack action that must target that enemy fighter.",
+   runemarks={
+
+   }
+},
+{
+   _id="e75f0786",
+   name="Trogg-guts",
+   warband="Ogor Mawtribes",
+   cost="triple",
+   description="For the rest of the battle round, each time a visible friendly fighter with the Ogor Mawtribes runemark is targeted by a melee attack action while they are within 6\" of this fighter, after the hit rolls have been made, you can pick a single hit from that attack action. A maximum of 1 damage point can be allocated to that fighter by that hit.",
+   runemarks={
+      "priest"
+   }
+},
+{
+   _id="0de98a55",
+   name="Biggest Game Hunter",
+   warband="Ogor Mawtribes",
+   cost="triple",
+   description="This fighter makes a bonus attack action. After that attack action, the target of that attack action makes a bonus move action directly towards this fighter, as if they were jumping, of a number of inches equal to the value of this ability. When doing so, they can move away from enemy fighters within 1\" at the start of that move action.",
    runemarks={
       "agile"
    }
 },
 {
-   _id="c45c8a49",
-   name="Ironfist",
-   warband="Ogor Mawtribes",
-   cost="double",
-   description="Pick a visible enemy fighter within 1\" of this fighter and roll 2 dice. For each roll of 3-5, allocate 1 damage point to that fighter. For each roll of 6, allocate a number of damage points to that fighter equal to the value of this ability.",
-   runemarks={
-      "bulwark"
-   }
-},
-{
-   _id="4d1168cf",
-   name="Lead the Skal",
-   warband="Ogor Mawtribes",
-   cost="double",
-   description="Pick a visible friendly fighter with the Beast runemark within 4\" of this fighter. That friendly fighter makes a bonus attack action.",
-   runemarks={
-      "hero",
-      "scout"
-   }
-},
-{
-   _id="0562672c",
-   name="Might Makes Right",
-   warband="Ogor Mawtribes",
-   cost="double",
-   description="A fighter can only use this ability if an enemy fighter has been taken down by an attack action made by them this activation. This fighter makes a bonus move action or a bonus attack action.",
-   runemarks={
-      "hero"
-   }
-},
-{
-   _id="27d60586",
-   name="On the Mawpath",
-   warband="Ogor Mawtribes",
-   cost="double",
-   description="Add 3 to this fighter's Move characteristic for their next move action in this activation.",
-   runemarks={
-      "brute"
-   }
-},
-{
-   _id="ee97ec8b",
-   name="Bullcharge",
+   _id="559d5c5a",
+   name="Loyal Sabrefangs",
    warband="Ogor Mawtribes",
    cost="triple",
-   description="Until the end of this fighter's activation, the next time this fighter finishes a move action within 1\" of an enemy fighter, pick a visible enemy fighter within 1\" of this fighter. Allocate a number of damage points to that fighter equal to the value of this ability.",
-   runemarks={
-      "brute"
-   }
-},
-{
-   _id="f908717e",
-   name="Bully of the First Degree",
-   warband="Ogor Mawtribes",
-   cost="triple",
-   description="Pick a visible friendly fighter within 2\" of this fighter. Allocate a number of damage points to that friendly fighter equal to half the value of this ability (rounding up). Then, that friendly fighter makes a bonus move action or a bonus attack action.",
-   runemarks={
-      "hero",
-      "champion"
-   }
-},
-{
-   _id="62590600",
-   name="Sneaky Traps",
-   warband="Ogor Mawtribes",
-   cost="double",
-   description="Until the end of the battle round, each time an enemy fighter finishes a move action within 3\" of this fighter, that fighter suffers impact damage.",
+   description="Pick a friendly fighter with the Ogor Mawtribes and Beast runemarks. For the rest of the battle round, that fighter can carry treasure and counts as 1 additional fighter when determining which player controls an objective.",
    runemarks={
       "trapper"
    }
 },
 {
-   _id="ef08e341",
-   name="Fire Breath",
+   _id="76a7aa21",
+   name="Pitiless Warlord",
    warband="Ogor Mawtribes",
-   cost="quad",
-   description="Allocate a number of damage points equal to the value of this ability to all visible enemy fighters within 3\" of this fighter.",
-   runemarks={
-      "hero",
-      "frenzied"
-   }
-},
-{
-   _id="0fbe4c5b",
-   name="Thunderous Blast of Hot Metal",
-   warband="Ogor Mawtribes",
-   cost="quad",
-   description="Add 3 to the Attacks and Strength characteristics of the next missile attack action made by this fighter this activation.",
-   runemarks={
-      "destroyer"
-   }
-},
-{
-   _id="5021d08c",
-   name="Quick Bite",
-   warband="Ogor Mawtribes",
-   cost="reaction",
-   description="A fighter can make this reaction after they are targeted by a melee attack action but before the hit rolls are made. If none of the hit rolls from that attack action result in a critical hit, allocate 3 damage points to the attacking fighter, and remove up to 3 damage points allocated to this fighter.",
+   cost="triple",
+   description="For the rest of the battle round, add 1 to the Attacks characteristic of melee attack actions made by visible friendly fighters with the Ogor Mawtribes runemark while they are within 9\" of this fighter. If an enemy fighter is taken down by this fighter's melee attack actions this activation, add 2 to the Attacks characteristic of those attack actions instead.",
    runemarks={
       "brute"
    }
 },
 {
-   _id="ee876af0",
-   name="Haul 'Em In",
+   _id="da1d499f",
+   name="Eat 'Em Alive",
    warband="Ogor Mawtribes",
-   cost="triple",
-   description="This fighter makes a bonus attack action. After that attack action, the target of that attack action makes a bonus move action directly towards this fighter, as if they were jumping, a number of inches equal to the value of this ability. When doing so, they can move away from enemy fighters within 1\" at the start of that move action.",
+   cost="quad",
+   description="Allocate D6+X damage points to an enemy fighter within 1\" of this fighter, where X is the value of this ability. Then, remove a number of damage points from this fighter equal to the number of damage points allocated by this ability this activation. If that enemy fighter is taken down by this ability, double the number of damage points removed from this fighter.",
    runemarks={
-      "ferocious"
+
+   }
+},
+{
+   _id="401a908d",
+   name="Shock and Gore",
+   warband="Ogor Mawtribes",
+   cost="quad",
+   description="For the rest of the battle round, each time an enemy fighter finishes a move action within 1\" of another visible friendly fighter with the Ogor Mawtribes runemark that does not have the Beast runemark and that is within 6\" of this fighter, this fighter can make a bonus move action. If that other friendly fighter has not activated this battle round and this fighter has activated this battle round, you can choose for that other friendly fighter to no longer be able to activate this battle round and for this fighter to activate an additional time this battle round. This effect can occur more than once per battle round.",
+   runemarks={
+      "bulwark"
    }
 },
 {
@@ -5052,7 +5423,7 @@ return {
    name="Give 'Em Both Barrels",
    warband="Order of Azyr",
    cost="triple",
-   description="This fighter makes a bonus ranged attack action. The Range characteristic for that attack action is double the value of this ability.",
+   description="This fighter makes a bonus missile attack action. The Range characteristic for that attack action is double the value of this ability.",
    runemarks={
       "scout"
    }
@@ -5316,7 +5687,7 @@ return {
    name="Immolation",
    warband="Pyregheists",
    cost="reaction",
-   description="A fighter can make this reaction when they are targeted by a melee attack action, after the damage is totalled but before it is allocated to this fighter, if it is enough for this fighter to be taken down. Cremate this fighter.’",
+   description="A fighter can make this reaction when they are targeted by a melee attack action, after the damage is totalled but before it is allocated to this fighter, if it is enough for this fighter to be taken down. Cremate this fighter. Then, this fighter is taken down. In a campaign battle, do not make an injury roll for this fighter.",
    runemarks={
 
    }
@@ -5929,7 +6300,7 @@ return {
    name="Warpstone Sights",
    warband="Skaven",
    cost="triple",
-   description="Pick a visible enemy fighter within 18\" of this fighter. For the rest of this fighter's activation, subtract the value of this ability from the Toughness characteristic of that enemy fighter (to a minimum of 1). If this fighter has not moved this activation and the value of this ability is equal to or greater than the unmodified Toughness characteristic of that enemy fighter, count each hit scored from the next ranged attack action made by this fighter as a critical hit instead. Before the Total Damage step for each of this fighter's ranged attack actions this activation, this fighter makes a bonus move action up to a number of inches equal to half the value of this ability, directly away from the target of that ranged attack and as if they were jumping.",
+   description="Pick a visible enemy fighter within 18\" of this fighter. For the rest of this fighter's activation, subtract the value of this ability from the Toughness characteristic of that enemy fighter (to a minimum of 1). If this fighter has not moved this activation and the value of this ability is equal to or greater than the unmodified Toughness characteristic of that enemy fighter, count each hit scored from the next missile attack action made by this fighter as a critical hit instead. Before the Total Damage step for each of this fighter's missile attack actions this activation, this fighter makes a bonus move action up to a number of inches equal to half the value of this ability, directly away from the target of that ranged attack and as if they were jumping.",
    runemarks={
       "hero",
       "destroyer"
@@ -7415,36 +7786,6 @@ return {
    }
 },
 {
-   _id="a050c36f",
-   name="Arcane Expertise",
-   warband="The Blades of the Hollow King",
-   cost="triple",
-   description="Pick another visible friendly fighter with the Hollow Blades and Hero runemarks within 6\" of this fighter. That other fighter can use the 'Rush', 'Onslaught' or 'Respite' abilities once during their next activation this battle round without needing or using any ability dice. That ability does not count towards the number of abilities that fighter can use in that activation.",
-   runemarks={
-      "mystic"
-   }
-},
-{
-   _id="d40af71f",
-   name="Graceful Killer",
-   warband="The Blades of the Hollow King",
-   cost="triple",
-   description="Pick an enemy fighter within 3\" of this fighter. Place this fighter within 1\" of that enemy fighter. After this fighter's final action this activation, you can pick a point within 3\" of this fighter. Place this fighter as near as possible to that point and more than 1\" from all enemy fighters.",
-   runemarks={
-      "brute"
-   }
-},
-{
-   _id="28b9f2d0",
-   name="Spirit Guidance",
-   warband="The Blades of the Hollow King",
-   cost="quad",
-   description="Pick 1 of the following effects:\n\n• Add 1 to the Attacks and Damage characteristics of this fighter's melee weapons until the end of their activation.\n\n• Add 3 to this fighter's Move characteristic until the end of their activation and this fighter has the Fly unemark until the end of their activation.",
-   runemarks={
-      "terrifying"
-   }
-},
-{
    _id="3382fbfd",
    name="The Chosen Kin",
    warband="The Chosen Axes",
@@ -7501,7 +7842,7 @@ return {
    cost="triple",
    description="Pick a friendly fighter with the Emberwatch and Champion runemarks that has been taken down, then roll a number of dice equal to the value of this ability. On any rolls of 3+:\n\n• Set up that fighter on a platform or the battlefield floor, more than 6\" from all enemy fighters. The fighter set up on the battlefield no longer counts as being taken down. Remove a number of damage points allocated to that fighter equal to the number of rolls of 3+ that were made.",
    runemarks={
-      "champion"
+      "hero"
    }
 },
 {
@@ -9075,7 +9416,7 @@ return {
    name="Knowing Just Where to Strike",
    warband="order",
    cost="double",
-   description="Until the end of this fighter's activation, ranged attack actions made by this fighter score a critical hit on a roll of 3+.",
+   description="Until the end of this fighter's activation, missile attack actions made by this fighter score a critical hit on a roll of 3+.",
    runemarks={
       "grombrindal"
    }
@@ -9114,7 +9455,7 @@ return {
    _id="40099170",
    name="Onslaught",
    warband="universal",
-   cost="double",
+   cost="triple",
    description="Add 1 to the Attacks characteristic of melee attack actions made by this fighter until the end of their activation.",
    runemarks={
 
@@ -9124,7 +9465,7 @@ return {
    _id="04bd58bb",
    name="Respite",
    warband="universal",
-   cost="triple",
+   cost="double",
    description="A fighter cannot use this ability if they are within 1\" of any enemy fighters. Remove a number of damage points allocated to this fighter equal to the value of this ability.",
    runemarks={
 
@@ -9142,10 +9483,10 @@ return {
 },
 {
    _id="8e7f9b93",
-   name="Rampage",
+   name="Reckoning",
    warband="universal",
    cost="quad",
-   description="This fighter can make a bonus move action up to a number of inches equal to the value of this ability. Then, they can make a bonus attack action.",
+   description="If half or more of the fighters in your warband are taken down, this fighter can make a bonus move action of a number of inches up to the value of this ability. Then, if they are within 1\" of any enemy fighters, they can make a bonus attack action.",
    runemarks={
 
    }
