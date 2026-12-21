@@ -929,6 +929,91 @@ return {
    }
 },
 {
+   _id="766d1535",
+   name="Fluid Combat Style",
+   warband="Cities of Sigmar: Castelite Hosts",
+   cost="double",
+   description="For the rest of the battle round, each time a friendly fighter with the Cities of Sigmar: Castelite Hosts runemark makes a melee attack action within 9\" of this fighter, before the hit rolls are made, pick 1 of the following:\n\n• Give that fighter a friendly Thexa token. If another fighter has that token, they no longer have it. While a friendly fighter has a friendly Thexa token, add 2 to the damage points allocated by each critical hit from melee attack actions made by them.\n\n• After that attack action, that fighter can make a bonus move action of 3\".",
+   runemarks={
+      "hero",
+      "trapper"
+   }
+},
+{
+   _id="46123ddc",
+   name="Ruinsweepers",
+   warband="Cities of Sigmar: Castelite Hosts",
+   cost="double",
+   description="Until the end of this fighter's activation, this fighter can fly when making move actions.",
+   runemarks={
+      "scout"
+   }
+},
+{
+   _id="3383c667",
+   name="Break Them Upon the Walls",
+   warband="Cities of Sigmar: Castelite Hosts",
+   cost="double",
+   description="For the rest of the battle round, add 1 to the Toughness characteristic of friendly fighters with the Cities of Sigmar: Castelite Hosts runemark while they are within 9\" of this fighter.",
+   runemarks={
+      "champion"
+   }
+},
+{
+   _id="19f59c47",
+   name="Grenades Out!",
+   warband="Cities of Sigmar: Castelite Hosts",
+   cost="double",
+   description="Pick a point on the battlefield floor within 6\" of this fighter and roll 2 dice for each fighter (friendly and enemy) within 3\" of that point. For each roll of 3-4, allocate 1 damage point to that fighter. For each roll of 5+, allocate 3 damage points to that fighter.",
+   runemarks={
+      "scout",
+      "terrifying"
+   }
+},
+{
+   _id="da3338be",
+   name="Consecrate the Land",
+   warband="Cities of Sigmar: Castelite Hosts",
+   cost="triple",
+   description="For the rest of the battle round, each time a friendly fighter with the Cities of Sigmar: Castelite Hosts runemark is targeted by a melee attack action while they are within 3\" of this fighter, critical hits from that attack action count as hits instead.",
+   runemarks={
+      "hero",
+      "brute"
+   }
+},
+{
+   _id="f791acea",
+   name="Deathly Candlelight",
+   warband="Cities of Sigmar: Castelite Hosts",
+   cost="triple",
+   description="Pick a visible enemy fighter within 12\" of this fighter. That fighter cannot use abilities or reactions for the rest of the battle round.",
+   runemarks={
+      "hero",
+      "terrifying"
+   }
+},
+{
+   _id="21a30f73",
+   name="The Flames of Aqshy",
+   warband="Cities of Sigmar: Castelite Hosts",
+   cost="triple",
+   description="Add the value of this ability to the damage points allocated to enemy fighters by each hit and critical hit from the next missile attack action made by this fighter in this activation.",
+   runemarks={
+      "hero",
+      "frenzied"
+   }
+},
+{
+   _id="90f79b79",
+   name="Cinders and Ashes",
+   warband="Cities of Sigmar: Castelite Hosts",
+   cost="triple",
+   description="This fighter cannot use this ability if they made any missile attack actions this activation. After using this ability, this fighter cannot make missile attack actions for the rest of the battle round. Pick an objective or terrain feature within 6\" of this fighter. At the end of the battle round, allocate D6 damage points to each fighter (friendly and enemy) within 3\" of that objective or terrain feature.",
+   runemarks={
+      "berserker"
+   }
+},
+{
    _id="70a5f036",
    name="Cut-throat Strike",
    warband="Cities of Sigmar: Darkling Covens",
@@ -1777,6 +1862,16 @@ return {
    }
 },
 {
+   _id="731d8f56",
+   name="Crimson Offerings",
+   warband="Daughters of Khaine",
+   cost="triple",
+   description="If an enemy fighter is taken down by this fighter's next melee attack action this activation, gain a number of wild dice equal to the value of this ability in the next initiative phase.",
+   runemarks={
+      "brute"
+   }
+},
+{
    _id="a6ef56dc",
    name="Brutal Rage",
    warband="Disciples of Tzeentch: Arcanites",
@@ -1887,6 +1982,17 @@ return {
    description="A fighter can make this reaction after they are targeted by an attack action but before the hit rolls are made. Pick one of the hit rolls, and change the value of one of your [doubles] to that value.",
    runemarks={
 
+   }
+},
+{
+   _id="217fe23e",
+   name="Long in the Planning",
+   warband="Disciples of Tzeentch: Arcanites",
+   cost="triple",
+   description="For the rest of the battle round, friendly fighters with the Disciples of Tzeentch: Arcanites runemark are illusory while they are within 6\" of this fighter.\n\nEach time an enemy fighter finishes a move action within 1\" of a friendly illusory fighter, you can pick another friendly fighter within 6\" of that friendly illusory fighter. For each of those friendly fighters, pick a point on a platform or the battlefield floor that is within 1\" of them and within 1\" of all enemy fighters that they are within 1\" of.\n\nRemove those friendly fighters from the battlefield and set them up with their base touching the point picked for the other fighter. If a fighter cannot be set up on a platform or the battlefield floor, this ability has no effect.",
+   runemarks={
+      "hero",
+      "bulwark"
    }
 },
 {
@@ -3090,6 +3196,17 @@ return {
    description="Pick a visible enemy fighter within 1\" of this fighter. That enemy fighter makes a bonus attack action targeting this fighter. Until the end of this fighter's activation: \n- Add 2 to the Attacks and Strength characteristics of melee attack actions made by this fighter that target that enemy fighter.\n- Add 3 to the damage points allocated by each critical hit from melee attack actions made by this fighter that target that enemy fighter.",
    runemarks={
       "bulwark"
+   }
+},
+{
+   _id="a360a387",
+   name="Slaughterous Celebrants",
+   warband="Hedonites of Slaanesh: Sybarites",
+   cost="double",
+   description="For the rest of the battle round, the first time each visible friendly fighter with the Hedonites of Slaanesh: Sybarites runemark that is within 9\" of this fighter makes a melee attack action, if that fighter started their activation within 1\" of an enemy fighter, add 2 to the Attacks characteristic of that attack action. If that fighter has the Berserker and/or Warrior runemarks, also add 1 to the Strength characteristic of that attack action.",
+   runemarks={
+      "hero",
+      "agile"
    }
 },
 {
@@ -4787,9 +4904,20 @@ return {
    }
 },
 {
+   _id="0992d6ea",
+   name="Shining Example",
+   warband="Lumineth Realm-lords",
+   cost="triple",
+   description="For the rest of the battle round, melee attack actions made by visible friendly fighters with the Lumineth Realm-lords and Warrior runemarks and that do not have the Mount runemark score critical hits on a 4+ while they are within 6\" of this fighter.",
+   runemarks={
+      "hero",
+      "icon-bearer"
+   }
+},
+{
    _id="d1c3e90e",
    name="Acidic Slime Trail",
-   warband="Maggotkin of Nurgle: Daemons",
+   warband="Maggotkin of Nurgle",
    cost="double",
    description="Pick a visible enemy fighter within 1\" of this fighter. This fighter makes a bonus disengage action. Then, allocate a number of damage points to that fighter equal to the value of this ability.",
    runemarks={
@@ -4799,7 +4927,7 @@ return {
 {
    _id="7b88e541",
    name="Jolly Gutpipes",
-   warband="Maggotkin of Nurgle: Daemons",
+   warband="Maggotkin of Nurgle",
    cost="double",
    description="Until the end of the battle round, add 1 to the Move characteristic of friendly fighters while they make a move action that starts within 7\" of this fighter.",
    runemarks={
@@ -4810,7 +4938,7 @@ return {
 {
    _id="36191fb0",
    name="Disgustingly Resilient",
-   warband="Maggotkin of Nurgle: Daemons",
+   warband="Maggotkin of Nurgle",
    cost="double",
    description="Roll a number of dice equal to the value of this ability. For each roll of 3+, remove up to 1 damage point allocated to this fighter.",
    runemarks={
@@ -4820,7 +4948,7 @@ return {
 {
    _id="e4fcbd83",
    name="Venomous Sting",
-   warband="Maggotkin of Nurgle: Daemons",
+   warband="Maggotkin of Nurgle",
    cost="double",
    description="Pick a visible enemy fighter within 1\" of this fighter and roll a dice. On a roll of 2+, until the end of this battle round, that fighter cannot make move actions or disengage actions.",
    runemarks={
@@ -4830,7 +4958,7 @@ return {
 {
    _id="4ba7bd21",
    name="Cloud of Flies",
-   warband="Maggotkin of Nurgle: Daemons",
+   warband="Maggotkin of Nurgle",
    cost="triple",
    description="Until the end of the battle round, subtract 1 from the Attacks characteristic (to a minimum of 1) of attack actions that target this fighter.",
    runemarks={
@@ -4838,20 +4966,9 @@ return {
    }
 },
 {
-   _id="9efb5761",
-   name="Grandfather's Blessing",
-   warband="Maggotkin of Nurgle: Daemons",
-   cost="triple",
-   description="Until the end of the battle round, add 1 to the Strength characteristic of melee attack actions made by visible friendly fighters while they are within 7\" of this fighter.",
-   runemarks={
-      "hero",
-      "champion"
-   }
-},
-{
    _id="eb4c8d1f",
    name="Menacing Overseer",
-   warband="Maggotkin of Nurgle: Daemons",
+   warband="Maggotkin of Nurgle",
    cost="quad",
    description="Until the end of the battle round, add 1 to the Attacks characteristic of melee attack actions made by visible friendly fighters while they are within 9\" of this fighter.",
    runemarks={
@@ -4861,7 +4978,7 @@ return {
 {
    _id="bc938e66",
    name="Disgusting Sneeze",
-   warband="Maggotkin of Nurgle: Daemons",
+   warband="Maggotkin of Nurgle",
    cost="triple",
    description="Pick a visible enemy fighter within 7\" of this fighter and roll a number of dice equal to the value of this ability. For each roll of 2+, allocate 1 damage point to that fighter.",
    runemarks={
@@ -4872,7 +4989,7 @@ return {
 {
    _id="26f3ceec",
    name="Endless Swarm",
-   warband="Maggotkin of Nurgle: Daemons",
+   warband="Maggotkin of Nurgle",
    cost="quad",
    description="Remove a number of damage points allocated to this fighter up to double the value of this ability.",
    runemarks={
@@ -4882,7 +4999,7 @@ return {
 {
    _id="7c142afa",
    name="Impossible to Wound",
-   warband="Maggotkin of Nurgle: Daemons",
+   warband="Maggotkin of Nurgle",
    cost="reaction",
    description="A fighter can make this reaction when they are targeted by a melee attack action but before the hit rolls are made. Subtract 1 from the damage points allocated to this fighter by each hit from that attack action (to a minimum of 1).",
    runemarks={
@@ -4892,7 +5009,7 @@ return {
 {
    _id="e5b4ec78",
    name="Stream of Corruption",
-   warband="Maggotkin of Nurgle: Rotbringers",
+   warband="Maggotkin of Nurgle",
    cost="triple",
    description="Pick a visible enemy fighter within 7\" of this fighter and roll 3 dice. For each roll of 5+, allocate 1 damage point to that fighter and, until the end of the battle round, subtract 1 from that fighter's Toughness characteristic (to a minimum of 1).",
    runemarks={
@@ -4903,7 +5020,7 @@ return {
 {
    _id="07e66087",
    name="Thrice-ripened Death's Head",
-   warband="Maggotkin of Nurgle: Rotbringers",
+   warband="Maggotkin of Nurgle",
    cost="double",
    description="Pick a visible enemy fighter within 7\" of this fighter and roll 2 dice. For each roll of 4-5, allocate 1 damage point to that fighter. For each roll of 6, allocate a number of damage points to that fighter equal to the value of this ability.",
    runemarks={
@@ -4914,7 +5031,7 @@ return {
 {
    _id="dc696c9b",
    name="Toll of the Sonorous Tocsin",
-   warband="Maggotkin of Nurgle: Rotbringers",
+   warband="Maggotkin of Nurgle",
    cost="double",
    description="Until the end of the battle round, add 1 to the Move characteristic of friendly fighters while they make a move action that starts within 7\" of this fighter.",
    runemarks={
@@ -4922,19 +5039,9 @@ return {
    }
 },
 {
-   _id="db96f167",
-   name="Venomous Sting",
-   warband="Maggotkin of Nurgle: Rotbringers",
-   cost="double",
-   description="Pick a visible enemy fighter within 1\" of this fighter and roll a dice. On a roll of 2+, until the end of this battle round, that fighter cannot make move actions or disengage actions.",
-   runemarks={
-      "destroyer"
-   }
-},
-{
    _id="cad56a1d",
    name="Spurting Mucus",
-   warband="Maggotkin of Nurgle: Rotbringers",
+   warband="Maggotkin of Nurgle",
    cost="double",
    description="Until the end of the battle round, each time this fighter is allocated a damage point by a melee attack action made by an enemy fighter, roll a dice. On a 3+ allocate 1 damage point to that enemy fighter.",
    runemarks={
@@ -4944,7 +5051,7 @@ return {
 {
    _id="77852703",
    name="Blighted Icon",
-   warband="Maggotkin of Nurgle: Rotbringers",
+   warband="Maggotkin of Nurgle",
    cost="triple",
    description="Until the end of the battle round, add 1 to the Toughness characteristic of visible friendly fighters while they are within 7\" of this fighter.",
    runemarks={
@@ -4954,7 +5061,7 @@ return {
 {
    _id="4ae93ad6",
    name="Grandfather's Blessing",
-   warband="Maggotkin of Nurgle: Rotbringers",
+   warband="Maggotkin of Nurgle",
    cost="triple",
    description="Until the end of the battle round, add 1 to the Strength characteristic of melee attack actions made by visible friendly fighters while they are within 7\" of this fighter.",
    runemarks={
@@ -4964,7 +5071,7 @@ return {
 {
    _id="43344368",
    name="Rotsword Stab",
-   warband="Maggotkin of Nurgle: Rotbringers",
+   warband="Maggotkin of Nurgle",
    cost="triple",
    description="This fighter can make a bonus melee attack action. If that bonus attack action scores any critical hits, roll a dice. On a roll of 4+, until the end of the battle, subtract 1 from the Move characteristic (to a minimum of 1) of the target fighter.",
    runemarks={
@@ -4975,7 +5082,7 @@ return {
 {
    _id="87f770a5",
    name="Unnatural Regeneration",
-   warband="Maggotkin of Nurgle: Rotbringers",
+   warband="Maggotkin of Nurgle",
    cost="triple",
    description="A fighter can only use this ability if there are no enemy fighters within 1\" of this fighter. Remove a number of damage points allocated to this fighter up to double the value of this ability.",
    runemarks={
@@ -4983,19 +5090,9 @@ return {
    }
 },
 {
-   _id="3ae55ee5",
-   name="Impossible to Wound",
-   warband="Maggotkin of Nurgle: Rotbringers",
-   cost="reaction",
-   description="A fighter can make this reaction when they are targeted by a melee attack action but before the hit rolls are made. Subtract 1 from the damage points allocated to this fighter by each hit from that attack action (to a minimum of 1).",
-   runemarks={
-
-   }
-},
-{
    _id="54617d11",
    name="Toll of the Doom Bell",
-   warband="Maggotkin of Nurgle: Rotbringers",
+   warband="Maggotkin of Nurgle",
    cost="quad",
    description="Until the end of the battle round, enemy fighters cannot use reactions or abilities while they are within 7\" of this fighter.",
    runemarks={
@@ -5613,11 +5710,41 @@ return {
    }
 },
 {
+   _id="f702cea7",
+   name="Clinical Efficiency",
+   warband="Ossiarch Bonereapers",
+   cost="triple",
+   description="Each visible friendly fighter with the Ossiarch Bonereapers runemark and either the Bulwark or Scout runemark that is within 6\" of this fighter can make a bonus attack action that must target an enemy fighter within 1\" of this fighter. Any such bonus missile attack actions can be made against that enemy fighter even though they are within 1\" of another fighter from the attacking fighter's warband.",
+   runemarks={
+      "brute"
+   }
+},
+{
+   _id="dda2f0b7",
+   name="No Escaping the Tithe",
+   warband="Ossiarch Bonereapers",
+   cost="triple",
+   description="Remove this fighter from the battlefield, then set them up again on a platform or the battlefield floor, either more than 6\" from all enemy fighters or within 1\" of an enemy fighter with the Hero runemark that is more than 3\" from all other fighters in their warband.",
+   runemarks={
+      "agile"
+   }
+},
+{
+   _id="79c0698f",
+   name="Balefire Arrows",
+   warband="Ossiarch Bonereapers",
+   cost="triple",
+   description="Pick an enemy fighter that had any damage points allocated to them by missile attack actions made by this fighter this battle round. Give that enemy fighter a balefire brazier token for the rest of the battle round. While they have that token, that fighter counts as 0 fighters when determining which player controls an objective and they cannot have any damage points removed from them. If an ability would remove any damage points from that fighter, that ability has no effect; remove that fighter's balefire brazier token instead.",
+   runemarks={
+      "scout"
+   }
+},
+{
    _id="22050b34",
    name="Balefire Cremation",
    warband="Pyregheists",
    cost="passive",
-   description="When an ability tells you to cremate a fighter, remove that fighter from the battlefield and place a Pyre token at the centre of the space occupied by that fighter. At the end of the battle round, after determining control of objectives, allocate 3 damage to each enemy fighter within 1\" of the centre of one or more Pyre tokens.",
+   description="When an ability tells you to cremate a fighter, remove that fighter from the battlefield and place a Pyre token at the centre of the space occupied by that fighter. At the end of the battle round, after determining control of objectives, allocate 3 damage to each enemy fighter within 2\" of the centre of one or more Pyre tokens.",
    runemarks={
 
    }
@@ -6900,7 +7027,7 @@ return {
    name="Ancient Aura",
    warband="Stormcast Eternals Ruination Chamber",
    cost="reaction",
-   description="A fighter can make this reaction when an enemy fighter within 6\" of them uses an ability. Roll a dice. Add 2 to the roll if this fighter has a Memorian token, then remove that token. If the roll equals or exceeds the value of that ability, that ability has no effect.",
+   description="A fighter that does not have the Beast runemark can make this reaction when an enemy fighter within 6\" of them uses an ability. Roll a dice. Add 2 to the roll if this fighter has a Memorian token, then remove that token. If the roll equals or exceeds the value of that ability, that ability has no effect.",
    runemarks={
 
    }
@@ -7646,6 +7773,17 @@ return {
    }
 },
 {
+   _id="5000bbd4",
+   name="Regenesis",
+   warband="Sylvaneth",
+   cost="double",
+   description="For the rest of the battle round, abilities used by friendly fighters with the Sylvaneth runemark have a value of 6.",
+   runemarks={
+      "hero",
+      "priest"
+   }
+},
+{
    _id="35f0c3bc",
    name="Scuttling Symbiosis",
    warband="Tarantulos Brood",
@@ -7781,6 +7919,36 @@ return {
    warband="Teratic Cohort",
    cost="quad",
    description="Each friendly fighter with the Teratic Cohort runemark in this fighter's battle group can make a bonus move action. When a fighter uses this ability, you can discard two of your saved wild dice. If you do, each friendly fighter with the Teratic Cohort runemark can make a bonus move action instead.",
+   runemarks={
+      "elite"
+   }
+},
+{
+   _id="7aae5a29",
+   name="Truebone Hunters",
+   warband="Thanatek's Tithe",
+   cost="passive",
+   description="Add 1 to the Attacks characteristic of melee attack actions made by friendly fighters with the Thanatek's Tithe and Agile runemarks that target truebone tithe enemy fighters, and add 1 to the damage points allocated by each critical hit from those melee attack actions.\n\nFor each truebone tithe enemy fighter that is taken down while they are within 6\" of any friendly fighters with the Thanatek's Tithe and Sentience runemarks, gain 2 additional wild dice at the start of each subsequent initiative phase this battle.",
+   runemarks={
+
+   }
+},
+{
+   _id="a599f923",
+   name="Endless Duty",
+   warband="Thanatek's Tithe",
+   cost="double",
+   description="This fighter makes a bonus move action of 3\". This fighter can make a bonus move action of 6\" instead if they finish that move action within 1\" of a truebone tithe enemy fighter.",
+   runemarks={
+      "agile"
+   }
+},
+{
+   _id="c0e3f0b4",
+   name="Sense Truebone",
+   warband="Thanatek's Tithe",
+   cost="triple",
+   description="Pick a visible enemy fighter within 12\" of this fighter. That fighter is a truebone tithe enemy fighter for the rest of the battle.",
    runemarks={
       "elite"
    }
@@ -8154,6 +8322,56 @@ return {
    warband="Thundrik's Profiteers",
    cost="triple",
    description="A fighter can use this ability only if they are within 6\" of a visible friendly Bjorgen Thundrik and it is the third battle round or later.  This fighter can make a bonus attack action.",
+   runemarks={
+
+   }
+},
+{
+   _id="6d86d345",
+   name="Aided by Tzul",
+   warband="Thyrielle's Zephyrites",
+   cost="passive",
+   description="In the first initiative phase, after the initiative roll, set up a friendly Tzul token within 6\" of any friendly fighters with the Thyrielle's Zephyrites runemark. In each subsequent initiative phase, after the initiative roll, you can pick a point on a platform or the battlefield floor within 6\" of a friendly Tzul token and more than 1\" from all fighters (friendly and enemy). Remove that token from the battlefield and then set it up with its base touching the point you picked.\n\nA Tzul token must be mounted on a 25mm base. Its position should be noted if an enemy fighter would finish a move action on top of it, and it is ignored for purposes of visibility.",
+   runemarks={
+
+   }
+},
+{
+   _id="efc5a770",
+   name="Hurricane Aid",
+   warband="Thyrielle's Zephyrites",
+   cost="double",
+   description="Add 1 to the Attacks characteristic of the next missile attack action made by this fighter this activation. If the target of that attack action is within 6\" of a friendly Tzul token, add 2 to the Attacks characteristic of that missile attack action instead.\n\nThat missile attack action can be made against an enemy fighter even if they are within 1\" of another fighter from the attacking fighter's warband.",
+   runemarks={
+      "ferocious"
+   }
+},
+{
+   _id="5726c4f7",
+   name="Zephyr Leap",
+   warband="Thyrielle's Zephyrites",
+   cost="double",
+   description="Until the end of this fighter's activation, this fighter can fly when making move actions. If they start a move action within 3\" of a friendly Tzul token, add 1 to their Move characteristic for that move action.",
+   runemarks={
+
+   }
+},
+{
+   _id="ce85cc23",
+   name="One with the Wind",
+   warband="Thyrielle's Zephyrites",
+   cost="double",
+   description="Remove a friendly Tzul token from the battlefield and set it up again on a platform or the battlefield floor more than 1\" from all fighters (friendly and enemy).",
+   runemarks={
+      "icon-bearer"
+   }
+},
+{
+   _id="08080228",
+   name="Cyclonic Pull",
+   warband="Thyrielle's Zephyrites",
+   cost="triple",
+   description="Pick an enemy fighter within 6\" of a friendly Tzul token and roll a number of dice equal to the value of this ability. That enemy fighter makes a bonus move action directly towards this fighter, as if they were jumping, of a number of inches equal to the total number of 3+ rolled for this ability. When doing so, they can move away from enemy fighters within 1\" at the start of that move action.",
    runemarks={
 
    }
@@ -9566,7 +9784,7 @@ return {
    name="Drag and Maul",
    warband="universal",
    cost="triple",
-   description="Pick a visible enemy fighter within 6\" of this monster. Remove that fighter from the battlefield and set them up within 1\" of this monster. Then, roll a number of dice equal to the value of this ability. For each 4+, allocate 3 damage points to that fighter.",
+   description="Pick a visible enemy fighter within 3\" of this monster. That fighter makes a bonus move action of 3\" directly towards this monster, as if they were jumping. When doing so, they can move away from enemy fighters within 1\" at the start of that move action. If that fighter finishes that move action within 1\" of this monster, roll a dice. On a 3+, allocate 3 damage points to that fighter.",
    runemarks={
       "monster"
    }

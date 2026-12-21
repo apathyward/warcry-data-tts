@@ -1708,6 +1708,11 @@
       "base_size_y": "25"
     },
     {
+      "name": "Lord of Hysteria",
+      "base_size_x": "40",
+      "base_size_y": "40"
+    },
+    {
       "name": "Darkoath Savagers"
     },
     {
@@ -3245,6 +3250,46 @@
       "base_size_y": "32"
     },
     {
+      "name": "Liege-Mortek",
+      "base_size_x": "32",
+      "base_size_y": "32"
+    },
+    {
+      "name": "Mortis Reaper",
+      "base_size_x": "32",
+      "base_size_y": "32"
+    },
+    {
+      "name": "Mortek Triax",
+      "base_size_x": "50",
+      "base_size_y": "50"
+    },
+    {
+      "name": "Thanatek",
+      "base_size_x": "32",
+      "base_size_y": "32"
+    },
+    {
+      "name": "Tukhar",
+      "base_size_x": "28.5",
+      "base_size_y": "28.5"
+    },
+    {
+      "name": "Sekhmor",
+      "base_size_x": "28.5",
+      "base_size_y": "28.5"
+    },
+    {
+      "name": "Xar-Tamok",
+      "base_size_x": "25",
+      "base_size_y": "25"
+    },
+    {
+      "name": "Medeb-Ahk",
+      "base_size_x": "25",
+      "base_size_y": "25"
+    },
+    {
       "name": "DeathAllyThrallMonster"
     },
     {
@@ -4513,6 +4558,11 @@
       "base_size_y": "28.5"
     },
     {
+      "name": "Blood Hag",
+      "base_size_x": "28.5",
+      "base_size_y": "28.5"
+    },
+    {
       "name": "KhainiteShadowstalkers"
     },
     {
@@ -5376,6 +5426,26 @@
       "base_size_y": "60"
     },
     {
+      "name": "Thyrielle, the Howling Gale",
+      "base_size_x": "28.5",
+      "base_size_y": "28.5"
+    },
+    {
+      "name": "Orieth the Guided",
+      "base_size_x": "28.5",
+      "base_size_y": "28.5"
+    },
+    {
+      "name": "Sirikith the Seeker",
+      "base_size_x": "28.5",
+      "base_size_y": "28.5"
+    },
+    {
+      "name": "Anara of the Unseen Path",
+      "base_size_x": "28.5",
+      "base_size_y": "28.5"
+    },
+    {
       "name": "SCE_Warrior "
     },
     {
@@ -6226,6 +6296,11 @@
       "base_size_y": "50"
     },
     {
+      "name": "Grove Guardian",
+      "base_size_x": "70",
+      "base_size_y": "105"
+    },
+    {
       "name": "HuntersofHuanchi"
     },
     {
@@ -6658,6 +6733,46 @@
       "name": "Scorched Yakob",
       "base_size_x": "25",
       "base_size_y": "25"
+    },
+    {
+      "name": "Jorvan Kreel, Heir of the Kraken",
+      "base_size_x": "32",
+      "base_size_y": "32"
+    },
+    {
+      "name": "Mallus Forgepriest",
+      "base_size_x": "28.5",
+      "base_size_y": "28.5"
+    },
+    {
+      "name": "Amethyst Knellmage",
+      "base_size_x": "32",
+      "base_size_y": "32"
+    },
+    {
+      "name": "Aqshian Pyrocaster",
+      "base_size_x": "32",
+      "base_size_y": "32"
+    },
+    {
+      "name": "Freeguild Gallant",
+      "base_size_x": "28.5",
+      "base_size_y": "28.5"
+    },
+    {
+      "name": "Freeguild Grenadier",
+      "base_size_x": "28.5",
+      "base_size_y": "28.5"
+    },
+    {
+      "name": "Freeguild Grenadier Sapper",
+      "base_size_x": "28.5",
+      "base_size_y": "28.5"
+    },
+    {
+      "name": "Cindergout",
+      "base_size_x": "28.5",
+      "base_size_y": "28.5"
     },
     {
       "name": "CoS Darkling Covens"
