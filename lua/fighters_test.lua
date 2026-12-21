@@ -1873,7 +1873,7 @@ return {
       runemarks={
          "beast"
       },
-      points="180",
+      points="175",
       abilities={
          {
             _id="73a644b7"
@@ -3215,7 +3215,7 @@ return {
       runemarks={
          "frenzied"
       },
-      points="80",
+      points="75",
       abilities={
          {
             _id="c36ec45c"
@@ -3381,7 +3381,7 @@ return {
          "agile",
          "beast"
       },
-      points="185",
+      points="175",
       abilities={
          {
             _id="c36ec45c"
@@ -3422,7 +3422,7 @@ return {
          "destroyer",
          "mount"
       },
-      points="230",
+      points="220",
       abilities={
          {
             _id="c36ec45c"
@@ -3466,7 +3466,7 @@ return {
          "beast",
          "ferocious"
       },
-      points="240",
+      points="210",
       abilities={
          {
             _id="c36ec45c"
@@ -3510,7 +3510,7 @@ return {
          "destroyer",
          "mount"
       },
-      points="285",
+      points="260",
       abilities={
          {
             _id="c36ec45c"
@@ -5164,7 +5164,7 @@ return {
          "minion",
          "destroyer"
       },
-      points="125",
+      points="115",
       abilities={
          {
             _id="3ffa85e3"
@@ -5209,7 +5209,7 @@ return {
       runemarks={
          "mystic"
       },
-      points="175",
+      points="155",
       abilities={
          {
             _id="3ffa85e3"
@@ -5255,7 +5255,7 @@ return {
          "hero",
          "mystic"
       },
-      points="205",
+      points="185",
       abilities={
          {
             _id="3ffa85e3"
@@ -5344,7 +5344,7 @@ return {
          "hero",
          "bulwark"
       },
-      points="155",
+      points="150",
       abilities={
          {
             _id="9b9f771f"
@@ -5750,7 +5750,7 @@ return {
       runemarks={
          "beast"
       },
-      points="300",
+      points="295",
       abilities={
          {
             _id="9b9f771f"
@@ -5966,7 +5966,7 @@ return {
       runemarks={
          "brute"
       },
-      points="125",
+      points="120",
       abilities={
          {
             _id="9b9f771f"
@@ -7438,26 +7438,25 @@ return {
       subfaction="",
       singleton="False",
       grand_alliance="chaos",
-      movement="10",
+      movement="4",
       toughness="4",
       wounds="25",
       weapons={
          {
-            attacks="4",
-            dmg_crit="5",
+            attacks="3",
+            dmg_crit="4",
             dmg_hit="2",
             max_range="2",
             min_range="0",
-            runemark="sword",
+            runemark="scythe",
             strength="4"
          }
       },
       runemarks={
-         "fly",
          "hero",
-         "champion"
+         "bulwark"
       },
-      points="255",
+      points="170",
       abilities={
          {
             _id="c829d5b7"
@@ -7469,10 +7468,10 @@ return {
             _id="7e2ed59f"
          },
          {
-            _id="cc46e0de"
+            _id="b3d111fb"
          },
          {
-            _id="b3d111fb"
+            _id="217fe23e"
          }
       },
       base_size_x="65",
@@ -10541,6 +10540,47 @@ return {
       base_size_y="32"
    },
    {
+      _id="434ff90f",
+      name="Lord of Hysteria",
+      warband="Hedonites of Slaanesh: Sybarites",
+      subfaction="",
+      singleton="False",
+      grand_alliance="chaos",
+      movement="5",
+      toughness="4",
+      wounds="25",
+      weapons={
+         {
+            attacks="3",
+            dmg_crit="5",
+            dmg_hit="2",
+            max_range="2",
+            min_range="0",
+            runemark="scythe",
+            strength="5"
+         }
+      },
+      runemarks={
+         "hero",
+         "agile"
+      },
+      points="170",
+      abilities={
+         {
+            _id="25ae4b3e"
+         },
+         {
+            _id="96b6782c"
+         },
+         {
+            _id="d9e17b86"
+         },
+         {
+            _id="a360a387"
+         }
+      }
+   },
+   {
       _id="133ee416",
       name="War Despot",
       warband="Helsmiths of Hashut",
@@ -12063,7 +12103,7 @@ return {
       runemarks={
 
       },
-      points="95",
+      points="85",
       abilities={
          {
             _id="de2478b0"
@@ -12257,7 +12297,7 @@ return {
          "hero",
          "priest"
       },
-      points="105",
+      points="90",
       abilities={
          {
             _id="de2478b0"
@@ -12314,7 +12354,7 @@ return {
    {
       _id="bb658018",
       name="Plaguebearer",
-      warband="Maggotkin of Nurgle: Daemons",
+      warband="Maggotkin of Nurgle",
       subfaction="",
       singleton="False",
       grand_alliance="chaos",
@@ -12335,7 +12375,7 @@ return {
       runemarks={
          "warrior"
       },
-      points="60",
+      points="80",
       abilities={
          {
             _id="36191fb0"
@@ -12345,6 +12385,12 @@ return {
          },
          {
             _id="7c142afa"
+         },
+         {
+            _id="cad56a1d"
+         },
+         {
+            _id="87f770a5"
          }
       },
       base_size_x="32",
@@ -12353,7 +12399,7 @@ return {
    {
       _id="68ef25a4",
       name="Plagueridden",
-      warband="Maggotkin of Nurgle: Daemons",
+      warband="Maggotkin of Nurgle",
       subfaction="",
       singleton="False",
       grand_alliance="chaos",
@@ -12388,6 +12434,15 @@ return {
          },
          {
             _id="7c142afa"
+         },
+         {
+            _id="cad56a1d"
+         },
+         {
+            _id="4ae93ad6"
+         },
+         {
+            _id="87f770a5"
          }
       },
       base_size_x="32",
@@ -12396,7 +12451,7 @@ return {
    {
       _id="64aee8cd",
       name="Nurglings",
-      warband="Maggotkin of Nurgle: Daemons",
+      warband="Maggotkin of Nurgle",
       subfaction="",
       singleton="False",
       grand_alliance="chaos",
@@ -12417,7 +12472,7 @@ return {
       runemarks={
          "minion"
       },
-      points="115",
+      points="100",
       abilities={
          {
             _id="36191fb0"
@@ -12427,6 +12482,12 @@ return {
          },
          {
             _id="7c142afa"
+         },
+         {
+            _id="cad56a1d"
+         },
+         {
+            _id="87f770a5"
          }
       },
       base_size_x="40",
@@ -12435,7 +12496,7 @@ return {
    {
       _id="384d1420",
       name="Poxbringer",
-      warband="Maggotkin of Nurgle: Daemons",
+      warband="Maggotkin of Nurgle",
       subfaction="",
       singleton="False",
       grand_alliance="chaos",
@@ -12465,7 +12526,7 @@ return {
       runemarks={
          "hero"
       },
-      points="130",
+      points="120",
       abilities={
          {
             _id="36191fb0"
@@ -12475,6 +12536,15 @@ return {
          },
          {
             _id="7c142afa"
+         },
+         {
+            _id="cad56a1d"
+         },
+         {
+            _id="4ae93ad6"
+         },
+         {
+            _id="87f770a5"
          }
       },
       base_size_x="32",
@@ -12483,7 +12553,7 @@ return {
    {
       _id="04b82f5a",
       name="Sloppity Bilepiper",
-      warband="Maggotkin of Nurgle: Daemons",
+      warband="Maggotkin of Nurgle",
       subfaction="",
       singleton="False",
       grand_alliance="chaos",
@@ -12505,7 +12575,7 @@ return {
          "hero",
          "agile"
       },
-      points="130",
+      points="120",
       abilities={
          {
             _id="7b88e541"
@@ -12518,6 +12588,15 @@ return {
          },
          {
             _id="7c142afa"
+         },
+         {
+            _id="cad56a1d"
+         },
+         {
+            _id="4ae93ad6"
+         },
+         {
+            _id="87f770a5"
          }
       },
       base_size_x="32",
@@ -12526,7 +12605,7 @@ return {
    {
       _id="f252c741",
       name="Spoilpox Scrivener",
-      warband="Maggotkin of Nurgle: Daemons",
+      warband="Maggotkin of Nurgle",
       subfaction="",
       singleton="False",
       grand_alliance="chaos",
@@ -12548,13 +12627,10 @@ return {
          "hero",
          "champion"
       },
-      points="135",
+      points="140",
       abilities={
          {
             _id="36191fb0"
-         },
-         {
-            _id="9efb5761"
          },
          {
             _id="eb4c8d1f"
@@ -12564,6 +12640,18 @@ return {
          },
          {
             _id="7c142afa"
+         },
+         {
+            _id="dc696c9b"
+         },
+         {
+            _id="cad56a1d"
+         },
+         {
+            _id="4ae93ad6"
+         },
+         {
+            _id="87f770a5"
          }
       },
       base_size_x="40",
@@ -12572,7 +12660,7 @@ return {
    {
       _id="872ffe2e",
       name="Beast of Nurgle",
-      warband="Maggotkin of Nurgle: Daemons",
+      warband="Maggotkin of Nurgle",
       subfaction="",
       singleton="False",
       grand_alliance="chaos",
@@ -12594,7 +12682,7 @@ return {
          "beast",
          "ferocious"
       },
-      points="150",
+      points="200",
       abilities={
          {
             _id="d1c3e90e"
@@ -12604,6 +12692,12 @@ return {
          },
          {
             _id="7c142afa"
+         },
+         {
+            _id="cad56a1d"
+         },
+         {
+            _id="87f770a5"
          }
       },
       base_size_x="65",
@@ -12612,7 +12706,7 @@ return {
    {
       _id="67ae7666",
       name="Plague Drone",
-      warband="Maggotkin of Nurgle: Daemons",
+      warband="Maggotkin of Nurgle",
       subfaction="",
       singleton="False",
       grand_alliance="chaos",
@@ -12634,7 +12728,7 @@ return {
          "fly",
          "destroyer"
       },
-      points="205",
+      points="180",
       abilities={
          {
             _id="36191fb0"
@@ -12644,6 +12738,12 @@ return {
          },
          {
             _id="7c142afa"
+         },
+         {
+            _id="cad56a1d"
+         },
+         {
+            _id="87f770a5"
          }
       },
       base_size_x="65",
@@ -12652,7 +12752,7 @@ return {
    {
       _id="f3ef89d8",
       name="Plaguebringer",
-      warband="Maggotkin of Nurgle: Daemons",
+      warband="Maggotkin of Nurgle",
       subfaction="",
       singleton="False",
       grand_alliance="chaos",
@@ -12688,6 +12788,15 @@ return {
          },
          {
             _id="7c142afa"
+         },
+         {
+            _id="cad56a1d"
+         },
+         {
+            _id="4ae93ad6"
+         },
+         {
+            _id="87f770a5"
          }
       },
       base_size_x="65",
@@ -12696,7 +12805,7 @@ return {
    {
       _id="h6aj4nmw",
       name="Phleghmus Potbelly",
-      warband="Maggotkin of Nurgle: Daemons",
+      warband="Maggotkin of Nurgle",
       subfaction="Grandfather's Gardeners",
       singleton="True",
       grand_alliance="chaos",
@@ -12733,6 +12842,15 @@ return {
          },
          {
             _id="ee0bc964"
+         },
+         {
+            _id="cad56a1d"
+         },
+         {
+            _id="4ae93ad6"
+         },
+         {
+            _id="87f770a5"
          }
       },
       base_size_x="40",
@@ -12741,7 +12859,7 @@ return {
    {
       _id="0aa544kc",
       name="Bug-eye Dripterus",
-      warband="Maggotkin of Nurgle: Daemons",
+      warband="Maggotkin of Nurgle",
       subfaction="Grandfather's Gardeners",
       singleton="True",
       grand_alliance="chaos",
@@ -12762,7 +12880,7 @@ return {
       runemarks={
          "icon-bearer"
       },
-      points="85",
+      points="95",
       abilities={
          {
             _id="36191fb0"
@@ -12772,6 +12890,15 @@ return {
          },
          {
             _id="b1cb3ec1"
+         },
+         {
+            _id="cad56a1d"
+         },
+         {
+            _id="77852703"
+         },
+         {
+            _id="87f770a5"
          }
       },
       base_size_x="32",
@@ -12780,7 +12907,7 @@ return {
    {
       _id="ss2onktu",
       name="Slunge",
-      warband="Maggotkin of Nurgle: Daemons",
+      warband="Maggotkin of Nurgle",
       subfaction="Grandfather's Gardeners",
       singleton="True",
       grand_alliance="chaos",
@@ -12801,7 +12928,7 @@ return {
       runemarks={
          "warrior"
       },
-      points="55",
+      points="70",
       abilities={
          {
             _id="36191fb0"
@@ -12814,6 +12941,12 @@ return {
          },
          {
             _id="b1cb3ec1"
+         },
+         {
+            _id="cad56a1d"
+         },
+         {
+            _id="87f770a5"
          }
       },
       base_size_x="32",
@@ -12822,7 +12955,7 @@ return {
    {
       _id="34be1gzm",
       name="Maggoty Strewg",
-      warband="Maggotkin of Nurgle: Daemons",
+      warband="Maggotkin of Nurgle",
       subfaction="Grandfather's Gardeners",
       singleton="True",
       grand_alliance="chaos",
@@ -12843,7 +12976,7 @@ return {
       runemarks={
          "warrior"
       },
-      points="60",
+      points="75",
       abilities={
          {
             _id="36191fb0"
@@ -12856,6 +12989,12 @@ return {
          },
          {
             _id="b1cb3ec1"
+         },
+         {
+            _id="cad56a1d"
+         },
+         {
+            _id="87f770a5"
          }
       },
       base_size_x="32",
@@ -12864,7 +13003,7 @@ return {
    {
       _id="ptlosfhz",
       name="Squort",
-      warband="Maggotkin of Nurgle: Daemons",
+      warband="Maggotkin of Nurgle",
       subfaction="Grandfather's Gardeners",
       singleton="True",
       grand_alliance="chaos",
@@ -12899,6 +13038,12 @@ return {
          },
          {
             _id="1f8ac0c8"
+         },
+         {
+            _id="cad56a1d"
+         },
+         {
+            _id="87f770a5"
          }
       },
       base_size_x="25",
@@ -12907,7 +13052,7 @@ return {
    {
       _id="a0c7c03d",
       name="Putrid Blightking with Blighted Weapon",
-      warband="Maggotkin of Nurgle: Rotbringers",
+      warband="Maggotkin of Nurgle",
       subfaction="",
       singleton="False",
       grand_alliance="chaos",
@@ -12931,13 +13076,16 @@ return {
       points="110",
       abilities={
          {
+            _id="36191fb0"
+         },
+         {
+            _id="7c142afa"
+         },
+         {
             _id="cad56a1d"
          },
          {
             _id="87f770a5"
-         },
-         {
-            _id="3ae55ee5"
          }
       },
       base_size_x="40",
@@ -12946,7 +13094,7 @@ return {
    {
       _id="5e06958f",
       name="Putrid Blightking with Filth-encrusted Shield",
-      warband="Maggotkin of Nurgle: Rotbringers",
+      warband="Maggotkin of Nurgle",
       subfaction="",
       singleton="False",
       grand_alliance="chaos",
@@ -12970,13 +13118,16 @@ return {
       points="110",
       abilities={
          {
+            _id="36191fb0"
+         },
+         {
+            _id="7c142afa"
+         },
+         {
             _id="cad56a1d"
          },
          {
             _id="87f770a5"
-         },
-         {
-            _id="3ae55ee5"
          }
       },
       base_size_x="40",
@@ -12985,7 +13136,7 @@ return {
    {
       _id="693c826f",
       name="Putrid Blightking Icon Bearer",
-      warband="Maggotkin of Nurgle: Rotbringers",
+      warband="Maggotkin of Nurgle",
       subfaction="",
       singleton="False",
       grand_alliance="chaos",
@@ -13009,6 +13160,12 @@ return {
       points="115",
       abilities={
          {
+            _id="36191fb0"
+         },
+         {
+            _id="7c142afa"
+         },
+         {
             _id="cad56a1d"
          },
          {
@@ -13016,9 +13173,6 @@ return {
          },
          {
             _id="87f770a5"
-         },
-         {
-            _id="3ae55ee5"
          }
       },
       base_size_x="40",
@@ -13027,7 +13181,7 @@ return {
    {
       _id="c4653f51",
       name="Putrid Blightking with Sonorous Tocsin",
-      warband="Maggotkin of Nurgle: Rotbringers",
+      warband="Maggotkin of Nurgle",
       subfaction="",
       singleton="False",
       grand_alliance="chaos",
@@ -13051,6 +13205,12 @@ return {
       points="120",
       abilities={
          {
+            _id="36191fb0"
+         },
+         {
+            _id="7c142afa"
+         },
+         {
             _id="dc696c9b"
          },
          {
@@ -13058,9 +13218,6 @@ return {
          },
          {
             _id="87f770a5"
-         },
-         {
-            _id="3ae55ee5"
          }
       },
       base_size_x="40",
@@ -13069,7 +13226,7 @@ return {
    {
       _id="b5374eef",
       name="Rotbringer Sorcerer",
-      warband="Maggotkin of Nurgle: Rotbringers",
+      warband="Maggotkin of Nurgle",
       subfaction="",
       singleton="False",
       grand_alliance="chaos",
@@ -13100,8 +13257,17 @@ return {
          "hero",
          "mystic"
       },
-      points="125",
+      points="120",
       abilities={
+         {
+            _id="36191fb0"
+         },
+         {
+            _id="eb4c8d1f"
+         },
+         {
+            _id="7c142afa"
+         },
          {
             _id="e5b4ec78"
          },
@@ -13113,9 +13279,6 @@ return {
          },
          {
             _id="87f770a5"
-         },
-         {
-            _id="3ae55ee5"
          }
       },
       base_size_x="32",
@@ -13124,7 +13287,7 @@ return {
    {
       _id="8391675f",
       name="Putrid Blightking Blightlord",
-      warband="Maggotkin of Nurgle: Rotbringers",
+      warband="Maggotkin of Nurgle",
       subfaction="",
       singleton="False",
       grand_alliance="chaos",
@@ -13148,6 +13311,15 @@ return {
       points="135",
       abilities={
          {
+            _id="36191fb0"
+         },
+         {
+            _id="eb4c8d1f"
+         },
+         {
+            _id="7c142afa"
+         },
+         {
             _id="cad56a1d"
          },
          {
@@ -13155,9 +13327,6 @@ return {
          },
          {
             _id="87f770a5"
-         },
-         {
-            _id="3ae55ee5"
          }
       },
       base_size_x="40",
@@ -13166,7 +13335,7 @@ return {
    {
       _id="8ad9b33a",
       name="Lord of Blights",
-      warband="Maggotkin of Nurgle: Rotbringers",
+      warband="Maggotkin of Nurgle",
       subfaction="",
       singleton="False",
       grand_alliance="chaos",
@@ -13188,8 +13357,17 @@ return {
          "hero",
          "bulwark"
       },
-      points="160",
+      points="170",
       abilities={
+         {
+            _id="36191fb0"
+         },
+         {
+            _id="eb4c8d1f"
+         },
+         {
+            _id="7c142afa"
+         },
          {
             _id="07e66087"
          },
@@ -13201,9 +13379,6 @@ return {
          },
          {
             _id="87f770a5"
-         },
-         {
-            _id="3ae55ee5"
          }
       },
       base_size_x="40",
@@ -13212,7 +13387,7 @@ return {
    {
       _id="167f9948",
       name="Lord of Plagues",
-      warband="Maggotkin of Nurgle: Rotbringers",
+      warband="Maggotkin of Nurgle",
       subfaction="",
       singleton="False",
       grand_alliance="chaos",
@@ -13233,8 +13408,17 @@ return {
       runemarks={
          "hero"
       },
-      points="160",
+      points="170",
       abilities={
+         {
+            _id="36191fb0"
+         },
+         {
+            _id="eb4c8d1f"
+         },
+         {
+            _id="7c142afa"
+         },
          {
             _id="cad56a1d"
          },
@@ -13243,9 +13427,6 @@ return {
          },
          {
             _id="87f770a5"
-         },
-         {
-            _id="3ae55ee5"
          }
       },
       base_size_x="40",
@@ -13254,7 +13435,7 @@ return {
    {
       _id="f1437afa",
       name="Harbinger of Decay",
-      warband="Maggotkin of Nurgle: Rotbringers",
+      warband="Maggotkin of Nurgle",
       subfaction="",
       singleton="False",
       grand_alliance="chaos",
@@ -13277,8 +13458,17 @@ return {
          "terrifying",
          "mount"
       },
-      points="165",
+      points="220",
       abilities={
+         {
+            _id="36191fb0"
+         },
+         {
+            _id="eb4c8d1f"
+         },
+         {
+            _id="7c142afa"
+         },
          {
             _id="cad56a1d"
          },
@@ -13290,9 +13480,6 @@ return {
          },
          {
             _id="87f770a5"
-         },
-         {
-            _id="3ae55ee5"
          }
       },
       base_size_x="52",
@@ -13301,7 +13488,7 @@ return {
    {
       _id="537fc489",
       name="Pusgoyle Blightlord",
-      warband="Maggotkin of Nurgle: Rotbringers",
+      warband="Maggotkin of Nurgle",
       subfaction="",
       singleton="False",
       grand_alliance="chaos",
@@ -13323,19 +13510,22 @@ return {
          "destroyer",
          "fly"
       },
-      points="260",
+      points="245",
       abilities={
          {
-            _id="db96f167"
+            _id="36191fb0"
+         },
+         {
+            _id="e4fcbd83"
+         },
+         {
+            _id="7c142afa"
          },
          {
             _id="cad56a1d"
          },
          {
             _id="87f770a5"
-         },
-         {
-            _id="3ae55ee5"
          }
       },
       base_size_x="65",
@@ -13344,7 +13534,7 @@ return {
    {
       _id="cfb33ba1",
       name="Lord of Afflictions",
-      warband="Maggotkin of Nurgle: Rotbringers",
+      warband="Maggotkin of Nurgle",
       subfaction="",
       singleton="False",
       grand_alliance="chaos",
@@ -13367,10 +13557,19 @@ return {
          "hero",
          "destroyer"
       },
-      points="320",
+      points="280",
       abilities={
          {
-            _id="db96f167"
+            _id="36191fb0"
+         },
+         {
+            _id="e4fcbd83"
+         },
+         {
+            _id="eb4c8d1f"
+         },
+         {
+            _id="7c142afa"
          },
          {
             _id="cad56a1d"
@@ -13380,9 +13579,6 @@ return {
          },
          {
             _id="87f770a5"
-         },
-         {
-            _id="3ae55ee5"
          }
       },
       base_size_x="65",
@@ -13391,7 +13587,7 @@ return {
    {
       _id="d22aa232",
       name="Sepsimus the Plaguesworn",
-      warband="Maggotkin of Nurgle: Rotbringers",
+      warband="Maggotkin of Nurgle",
       subfaction="The Wurmspat",
       singleton="False",
       grand_alliance="chaos",
@@ -13412,16 +13608,19 @@ return {
       runemarks={
 
       },
-      points="110",
+      points="120",
       abilities={
+         {
+            _id="36191fb0"
+         },
+         {
+            _id="7c142afa"
+         },
          {
             _id="cad56a1d"
          },
          {
             _id="87f770a5"
-         },
-         {
-            _id="3ae55ee5"
          }
       },
       base_size_x="40",
@@ -13430,7 +13629,7 @@ return {
    {
       _id="6ecb17bc",
       name="Ghulgoch the Butcher",
-      warband="Maggotkin of Nurgle: Rotbringers",
+      warband="Maggotkin of Nurgle",
       subfaction="The Wurmspat",
       singleton="False",
       grand_alliance="chaos",
@@ -13451,16 +13650,19 @@ return {
       runemarks={
          "beast"
       },
-      points="100",
+      points="140",
       abilities={
+         {
+            _id="36191fb0"
+         },
+         {
+            _id="7c142afa"
+         },
          {
             _id="cad56a1d"
          },
          {
             _id="87f770a5"
-         },
-         {
-            _id="3ae55ee5"
          }
       },
       base_size_x="40",
@@ -13469,7 +13671,7 @@ return {
    {
       _id="7d372b98",
       name="Fecula Flyblown",
-      warband="Maggotkin of Nurgle: Rotbringers",
+      warband="Maggotkin of Nurgle",
       subfaction="The Wurmspat",
       singleton="False",
       grand_alliance="chaos",
@@ -13500,8 +13702,17 @@ return {
          "hero",
          "mystic"
       },
-      points="170",
+      points="150",
       abilities={
+         {
+            _id="36191fb0"
+         },
+         {
+            _id="eb4c8d1f"
+         },
+         {
+            _id="7c142afa"
+         },
          {
             _id="e5b4ec78"
          },
@@ -13515,9 +13726,6 @@ return {
             _id="87f770a5"
          },
          {
-            _id="3ae55ee5"
-         },
-         {
             _id="99104002"
          }
       },
@@ -13527,7 +13735,7 @@ return {
    {
       _id="75a035fc",
       name="Harbinger of Decay with Doom Bell",
-      warband="Maggotkin of Nurgle: Rotbringers",
+      warband="Maggotkin of Nurgle",
       subfaction="",
       singleton="False",
       grand_alliance="chaos",
@@ -13552,6 +13760,15 @@ return {
       points="150",
       abilities={
          {
+            _id="36191fb0"
+         },
+         {
+            _id="eb4c8d1f"
+         },
+         {
+            _id="7c142afa"
+         },
+         {
             _id="cad56a1d"
          },
          {
@@ -13559,9 +13776,6 @@ return {
          },
          {
             _id="87f770a5"
-         },
-         {
-            _id="3ae55ee5"
          },
          {
             _id="54617d11"
@@ -14267,7 +14481,7 @@ return {
          "hero",
          "brute"
       },
-      points="200",
+      points="175",
       abilities={
          {
             _id="98b09ffe"
@@ -16469,7 +16683,7 @@ return {
          "hero",
          "agile"
       },
-      points="120",
+      points="130",
       abilities={
          {
             _id="2a537a2f"
@@ -17405,7 +17619,7 @@ return {
          "hero",
          "elite"
       },
-      points="155",
+      points="140",
       abilities={
          {
             _id="37f92b91"
@@ -17448,7 +17662,7 @@ return {
          "hero",
          "champion"
       },
-      points="175",
+      points="150",
       abilities={
          {
             _id="37f92b91"
@@ -19303,7 +19517,7 @@ return {
       runemarks={
          "beast"
       },
-      points="90",
+      points="75",
       abilities={
          {
             _id="5557403e"
@@ -19564,7 +19778,7 @@ return {
       runemarks={
          "mystic"
       },
-      points="145",
+      points="130",
       abilities={
          {
             _id="5557403e"
@@ -19649,7 +19863,7 @@ return {
          "agile",
          "beast"
       },
-      points="50",
+      points="55",
       abilities={
          {
             _id="cd0304e1"
@@ -20401,7 +20615,7 @@ return {
       runemarks={
          "beast"
       },
-      points="195",
+      points="175",
       abilities={
          {
             _id="d6b28f28"
@@ -20443,7 +20657,7 @@ return {
       runemarks={
          "hero"
       },
-      points="200",
+      points="185",
       abilities={
          {
             _id="eb8fdbfa"
@@ -20485,7 +20699,7 @@ return {
       runemarks={
          "elite"
       },
-      points="90",
+      points="75",
       abilities={
          {
             _id="48f97b6e"
@@ -20524,7 +20738,7 @@ return {
       runemarks={
          "elite"
       },
-      points="90",
+      points="80",
       abilities={
          {
             _id="48f97b6e"
@@ -20563,7 +20777,7 @@ return {
       runemarks={
          "scout"
       },
-      points="105",
+      points="100",
       abilities={
          {
             _id="48f97b6e"
@@ -20603,7 +20817,7 @@ return {
          "elite",
          "destroyer"
       },
-      points="115",
+      points="100",
       abilities={
          {
             _id="48f97b6e"
@@ -20646,7 +20860,7 @@ return {
          "elite",
          "destroyer"
       },
-      points="115",
+      points="100",
       abilities={
          {
             _id="48f97b6e"
@@ -20729,7 +20943,7 @@ return {
          "elite",
          "destroyer"
       },
-      points="205",
+      points="190",
       abilities={
          {
             _id="48f97b6e"
@@ -21329,7 +21543,7 @@ return {
          "hero",
          "agile"
       },
-      points="285",
+      points="270",
       abilities={
          {
             _id="0d073880"
@@ -21378,7 +21592,7 @@ return {
          "hero",
          "terrifying"
       },
-      points="300",
+      points="275",
       abilities={
          {
             _id="0d073880"
@@ -21428,7 +21642,7 @@ return {
          "hero",
          "agile"
       },
-      points="315",
+      points="290",
       abilities={
          {
             _id="0d073880"
@@ -21531,7 +21745,7 @@ return {
          "mount",
          "fly"
       },
-      points="295",
+      points="265",
       abilities={
          {
             _id="0d073880"
@@ -21734,7 +21948,7 @@ return {
       runemarks={
          "hero"
       },
-      points="175",
+      points="155",
       abilities={
          {
             _id="0d073880"
@@ -21780,7 +21994,7 @@ return {
          "bulwark",
          "minion"
       },
-      points="80",
+      points="75",
       abilities={
          {
             _id="0d073880"
@@ -21826,7 +22040,7 @@ return {
          "bulwark",
          "minion"
       },
-      points="85",
+      points="80",
       abilities={
          {
             _id="0d073880"
@@ -24206,7 +24420,7 @@ return {
          "scout",
          "fly"
       },
-      points="140",
+      points="155",
       abilities={
          {
             _id="37ab8133"
@@ -25292,6 +25506,342 @@ return {
       base_size_y="40"
    },
    {
+      _id="66e5f053",
+      name="Liege-Mortek",
+      warband="Ossiarch Bonereapers",
+      subfaction="",
+      singleton="False",
+      grand_alliance="death",
+      movement="3",
+      toughness="6",
+      wounds="20",
+      weapons={
+         {
+            attacks="4",
+            dmg_crit="4",
+            dmg_hit="2",
+            max_range="1",
+            min_range="0",
+            runemark="sword",
+            strength="4"
+         }
+      },
+      runemarks={
+         "hero",
+         "brute"
+      },
+      points="155",
+      abilities={
+         {
+            _id="adad4b92"
+         },
+         {
+            _id="43124d95"
+         },
+         {
+            _id="cb23e335"
+         },
+         {
+            _id="f702cea7"
+         }
+      }
+   },
+   {
+      _id="f385e780",
+      name="Mortis Reaper",
+      warband="Ossiarch Bonereapers",
+      subfaction="",
+      singleton="False",
+      grand_alliance="death",
+      movement="5",
+      toughness="4",
+      wounds="15",
+      weapons={
+         {
+            attacks="4",
+            dmg_crit="4",
+            dmg_hit="2",
+            max_range="1",
+            min_range="0",
+            runemark="sword",
+            strength="4"
+         }
+      },
+      runemarks={
+         "agile"
+      },
+      points="125",
+      abilities={
+         {
+            _id="adad4b92"
+         },
+         {
+            _id="cb23e335"
+         },
+         {
+            _id="dda2f0b7"
+         }
+      }
+   },
+   {
+      _id="a655d75e",
+      name="Mortek Triax",
+      warband="Ossiarch Bonereapers",
+      subfaction="",
+      singleton="False",
+      grand_alliance="death",
+      movement="3",
+      toughness="4",
+      wounds="10",
+      weapons={
+         {
+            attacks="2",
+            dmg_crit="3",
+            dmg_hit="1",
+            max_range="1",
+            min_range="0",
+            runemark="unarmed",
+            strength="3"
+         },
+         {
+            attacks="2",
+            dmg_crit="4",
+            dmg_hit="2",
+            max_range="15",
+            min_range="3",
+            runemark="ranged",
+            strength="3"
+         }
+      },
+      runemarks={
+         "scout"
+      },
+      points="100",
+      abilities={
+         {
+            _id="adad4b92"
+         },
+         {
+            _id="cb23e335"
+         },
+         {
+            _id="79c0698f"
+         }
+      }
+   },
+   {
+      _id="4cc7fc60",
+      name="Thanatek",
+      warband="Ossiarch Bonereapers",
+      subfaction="Thanatek's Tithe",
+      singleton="True",
+      grand_alliance="death",
+      movement="3",
+      toughness="4",
+      wounds="20",
+      weapons={
+         {
+            attacks="4",
+            dmg_crit="3",
+            dmg_hit="1",
+            max_range="1",
+            min_range="0",
+            runemark="club",
+            strength="3"
+         },
+         {
+            attacks="2",
+            dmg_crit="6",
+            dmg_hit="3",
+            max_range="7",
+            min_range="3",
+            runemark="blast",
+            strength="3"
+         }
+      },
+      runemarks={
+         "elite"
+      },
+      points="150",
+      abilities={
+         {
+            _id="adad4b92"
+         },
+         {
+            _id="cb23e335"
+         },
+         {
+            _id="c6ad14aa"
+         },
+         {
+            _id="7aae5a29"
+         },
+         {
+            _id="c0e3f0b4"
+         }
+      }
+   },
+   {
+      _id="96729594",
+      name="Tukhar",
+      warband="Ossiarch Bonereapers",
+      subfaction="Thanatek's Tithe",
+      singleton="True",
+      grand_alliance="death",
+      movement="5",
+      toughness="4",
+      wounds="15",
+      weapons={
+         {
+            attacks="4",
+            dmg_crit="4",
+            dmg_hit="2",
+            max_range="1",
+            min_range="0",
+            runemark="sword",
+            strength="4"
+         }
+      },
+      runemarks={
+         "agile"
+      },
+      points="130",
+      abilities={
+         {
+            _id="adad4b92"
+         },
+         {
+            _id="cb23e335"
+         },
+         {
+            _id="dda2f0b7"
+         },
+         {
+            _id="7aae5a29"
+         },
+         {
+            _id="a599f923"
+         }
+      }
+   },
+   {
+      _id="64629c9b",
+      name="Sekhmor",
+      warband="Ossiarch Bonereapers",
+      subfaction="Thanatek's Tithe",
+      singleton="True",
+      grand_alliance="death",
+      movement="5",
+      toughness="4",
+      wounds="15",
+      weapons={
+         {
+            attacks="4",
+            dmg_crit="4",
+            dmg_hit="2",
+            max_range="1",
+            min_range="0",
+            runemark="sword",
+            strength="4"
+         }
+      },
+      runemarks={
+         "agile"
+      },
+      points="130",
+      abilities={
+         {
+            _id="adad4b92"
+         },
+         {
+            _id="cb23e335"
+         },
+         {
+            _id="dda2f0b7"
+         },
+         {
+            _id="7aae5a29"
+         },
+         {
+            _id="a599f923"
+         }
+      }
+   },
+   {
+      _id="c82d3913",
+      name="Xar-Tamok",
+      warband="Ossiarch Bonereapers",
+      subfaction="Thanatek's Tithe",
+      singleton="True",
+      grand_alliance="death",
+      movement="3",
+      toughness="4",
+      wounds="12",
+      weapons={
+         {
+            attacks="3",
+            dmg_crit="4",
+            dmg_hit="1",
+            max_range="2",
+            min_range="0",
+            runemark="spear",
+            strength="4"
+         }
+      },
+      runemarks={
+         "sentience"
+      },
+      points="115",
+      abilities={
+         {
+            _id="adad4b92"
+         },
+         {
+            _id="cb23e335"
+         },
+         {
+            _id="7aae5a29"
+         }
+      }
+   },
+   {
+      _id="9d57333e",
+      name="Medeb-Ahk",
+      warband="Ossiarch Bonereapers",
+      subfaction="Thanatek's Tithe",
+      singleton="True",
+      grand_alliance="death",
+      movement="3",
+      toughness="4",
+      wounds="12",
+      weapons={
+         {
+            attacks="3",
+            dmg_crit="4",
+            dmg_hit="1",
+            max_range="2",
+            min_range="0",
+            runemark="spear",
+            strength="4"
+         }
+      },
+      runemarks={
+         "sentience"
+      },
+      points="115",
+      abilities={
+         {
+            _id="adad4b92"
+         },
+         {
+            _id="cb23e335"
+         },
+         {
+            _id="7aae5a29"
+         }
+      }
+   },
+   {
       _id="8a46a02f",
       name="Deacon of Flames with Brazier Staff",
       warband="Pyregheists",
@@ -25677,7 +26227,7 @@ return {
       runemarks={
 
       },
-      points="55",
+      points="60",
       abilities={
          {
             _id="6ae16d7b"
@@ -25872,7 +26422,7 @@ return {
       runemarks={
          "minion"
       },
-      points="50",
+      points="55",
       abilities={
          {
             _id="584ded6d"
@@ -25908,7 +26458,7 @@ return {
       runemarks={
          "minion"
       },
-      points="50",
+      points="55",
       abilities={
          {
             _id="584ded6d"
@@ -25944,7 +26494,7 @@ return {
       runemarks={
          "minion"
       },
-      points="50",
+      points="55",
       abilities={
          {
             _id="584ded6d"
@@ -27150,7 +27700,7 @@ return {
          "minion",
          "frenzied"
       },
-      points="60",
+      points="70",
       abilities={
          {
             _id="584ded6d"
@@ -27190,7 +27740,7 @@ return {
          "minion",
          "frenzied"
       },
-      points="60",
+      points="70",
       abilities={
          {
             _id="584ded6d"
@@ -27230,7 +27780,7 @@ return {
          "minion",
          "frenzied"
       },
-      points="60",
+      points="70",
       abilities={
          {
             _id="584ded6d"
@@ -27270,7 +27820,7 @@ return {
          "minion",
          "frenzied"
       },
-      points="70",
+      points="75",
       abilities={
          {
             _id="584ded6d"
@@ -27728,7 +28278,7 @@ return {
       runemarks={
          "minion"
       },
-      points="65",
+      points="70",
       abilities={
          {
             _id="584ded6d"
@@ -27767,7 +28317,7 @@ return {
       runemarks={
          "minion"
       },
-      points="55",
+      points="60",
       abilities={
          {
             _id="584ded6d"
@@ -27806,7 +28356,7 @@ return {
       runemarks={
          "minion"
       },
-      points="55",
+      points="60",
       abilities={
          {
             _id="584ded6d"
@@ -27941,7 +28491,7 @@ return {
          "hero",
          "mystic"
       },
-      points="135",
+      points="155",
       abilities={
          {
             _id="cf6468c5"
@@ -29404,7 +29954,7 @@ return {
          "monster",
          "ferocious"
       },
-      points="275",
+      points="300",
       abilities={
          {
             _id="6e5b14b2"
@@ -30815,7 +31365,8 @@ return {
       },
       runemarks={
          "hero",
-         "scout"
+         "scout",
+         "mount"
       },
       points="215",
       abilities={
@@ -30872,7 +31423,8 @@ return {
          }
       },
       runemarks={
-         "scout"
+         "scout",
+         "mount"
       },
       points="175",
       abilities={
@@ -37456,6 +38008,359 @@ return {
       base_size_y="25"
    },
    {
+      _id="8c7d6aca",
+      name="Jorvan Kreel, Heir of the Kraken",
+      warband="Cities of Sigmar: Castelite Hosts",
+      subfaction="",
+      singleton="True",
+      grand_alliance="order",
+      movement="5",
+      toughness="4",
+      wounds="22",
+      weapons={
+         {
+            attacks="6",
+            dmg_crit="3",
+            dmg_hit="2",
+            max_range="1",
+            min_range="0",
+            runemark="sword",
+            strength="3"
+         }
+      },
+      runemarks={
+         "hero",
+         "trapper"
+      },
+      points="170",
+      abilities={
+         {
+            _id="be7e8fe2"
+         },
+         {
+            _id="fac70527"
+         },
+         {
+            _id="766d1535"
+         }
+      }
+   },
+   {
+      _id="cfdb1d9b",
+      name="Mallus Forgepriest",
+      warband="Cities of Sigmar: Castelite Hosts",
+      subfaction="",
+      singleton="False",
+      grand_alliance="order",
+      movement="4",
+      toughness="4",
+      wounds="20",
+      weapons={
+         {
+            attacks="3",
+            dmg_crit="3",
+            dmg_hit="2",
+            max_range="1",
+            min_range="0",
+            runemark="mace",
+            strength="4"
+         }
+      },
+      runemarks={
+         "hero",
+         "brute"
+      },
+      points="125",
+      abilities={
+         {
+            _id="be7e8fe2"
+         },
+         {
+            _id="fac70527"
+         },
+         {
+            _id="da3338be"
+         }
+      }
+   },
+   {
+      _id="21803a63",
+      name="Amethyst Knellmage",
+      warband="Cities of Sigmar: Castelite Hosts",
+      subfaction="",
+      singleton="False",
+      grand_alliance="order",
+      movement="4",
+      toughness="3",
+      wounds="18",
+      weapons={
+         {
+            attacks="3",
+            dmg_crit="3",
+            dmg_hit="1",
+            max_range="2",
+            min_range="0",
+            runemark="scythe",
+            strength="3"
+         },
+         {
+            attacks="2",
+            dmg_crit="7",
+            dmg_hit="3",
+            max_range="7",
+            min_range="3",
+            runemark="blast",
+            strength="3"
+         }
+      },
+      runemarks={
+         "hero",
+         "terrifying"
+      },
+      points="115",
+      abilities={
+         {
+            _id="be7e8fe2"
+         },
+         {
+            _id="fac70527"
+         },
+         {
+            _id="f791acea"
+         }
+      }
+   },
+   {
+      _id="1d470a76",
+      name="Aqshian Pyrocaster",
+      warband="Cities of Sigmar: Castelite Hosts",
+      subfaction="",
+      singleton="False",
+      grand_alliance="order",
+      movement="4",
+      toughness="3",
+      wounds="18",
+      weapons={
+         {
+            attacks="4",
+            dmg_crit="3",
+            dmg_hit="1",
+            max_range="1",
+            min_range="0",
+            runemark="unarmed",
+            strength="3"
+         },
+         {
+            attacks="2",
+            dmg_crit="7",
+            dmg_hit="3",
+            max_range="7",
+            min_range="3",
+            runemark="blast",
+            strength="3"
+         }
+      },
+      runemarks={
+         "hero",
+         "frenzied"
+      },
+      points="150",
+      abilities={
+         {
+            _id="be7e8fe2"
+         },
+         {
+            _id="fac70527"
+         },
+         {
+            _id="21a30f73"
+         }
+      }
+   },
+   {
+      _id="61177757",
+      name="Freeguild Gallant",
+      warband="Cities of Sigmar: Castelite Hosts",
+      subfaction="",
+      singleton="False",
+      grand_alliance="order",
+      movement="4",
+      toughness="4",
+      wounds="12",
+      weapons={
+         {
+            attacks="3",
+            dmg_crit="4",
+            dmg_hit="2",
+            max_range="1",
+            min_range="0",
+            runemark="sword",
+            strength="3"
+         }
+      },
+      runemarks={
+         "champion"
+      },
+      points="85",
+      abilities={
+         {
+            _id="be7e8fe2"
+         },
+         {
+            _id="fac70527"
+         },
+         {
+            _id="3383c667"
+         }
+      }
+   },
+   {
+      _id="037f52d7",
+      name="Freeguild Grenadier",
+      warband="Cities of Sigmar: Castelite Hosts",
+      subfaction="",
+      singleton="False",
+      grand_alliance="order",
+      movement="4",
+      toughness="3",
+      wounds="10",
+      weapons={
+         {
+            attacks="3",
+            dmg_crit="4",
+            dmg_hit="3",
+            max_range="2",
+            min_range="0",
+            runemark="axe",
+            strength="4"
+         },
+         {
+            attacks="2",
+            dmg_crit="4",
+            dmg_hit="2",
+            max_range="8",
+            min_range="0",
+            runemark="ranged",
+            strength="4"
+         }
+      },
+      runemarks={
+         "scout"
+      },
+      points="100",
+      abilities={
+         {
+            _id="be7e8fe2"
+         },
+         {
+            _id="fac70527"
+         },
+         {
+            _id="46123ddc"
+         }
+      }
+   },
+   {
+      _id="65660ef6",
+      name="Freeguild Grenadier Sapper",
+      warband="Cities of Sigmar: Castelite Hosts",
+      subfaction="",
+      singleton="False",
+      grand_alliance="order",
+      movement="4",
+      toughness="3",
+      wounds="10",
+      weapons={
+         {
+            attacks="3",
+            dmg_crit="4",
+            dmg_hit="3",
+            max_range="2",
+            min_range="0",
+            runemark="axe",
+            strength="4"
+         },
+         {
+            attacks="2",
+            dmg_crit="4",
+            dmg_hit="2",
+            max_range="8",
+            min_range="0",
+            runemark="ranged",
+            strength="4"
+         }
+      },
+      runemarks={
+         "scout",
+         "terrifying"
+      },
+      points="115",
+      abilities={
+         {
+            _id="be7e8fe2"
+         },
+         {
+            _id="fac70527"
+         },
+         {
+            _id="46123ddc"
+         },
+         {
+            _id="19f59c47"
+         }
+      }
+   },
+   {
+      _id="023beba3",
+      name="Cindergout",
+      warband="Cities of Sigmar: Castelite Hosts",
+      subfaction="",
+      singleton="False",
+      grand_alliance="order",
+      movement="4",
+      toughness="3",
+      wounds="10",
+      weapons={
+         {
+            attacks="2",
+            dmg_crit="3",
+            dmg_hit="1",
+            max_range="1",
+            min_range="0",
+            runemark="unarmed",
+            strength="3"
+         },
+         {
+            attacks="6",
+            dmg_crit="2",
+            dmg_hit="2",
+            max_range="6",
+            min_range="0",
+            runemark="blast",
+            strength="1"
+         }
+      },
+      runemarks={
+         "scout",
+         "berserker"
+      },
+      points="100",
+      abilities={
+         {
+            _id="be7e8fe2"
+         },
+         {
+            _id="fac70527"
+         },
+         {
+            _id="46123ddc"
+         },
+         {
+            _id="90f79b79"
+         }
+      }
+   },
+   {
       _id="1921c507",
       name="Dreadspear",
       warband="Cities of Sigmar: Darkling Covens",
@@ -38221,7 +39126,7 @@ return {
       runemarks={
          "bulwark"
       },
-      points="75",
+      points="80",
       abilities={
          {
             _id="4aaba4d0"
@@ -38263,7 +39168,7 @@ return {
       runemarks={
          "champion"
       },
-      points="80",
+      points="85",
       abilities={
          {
             _id="4aaba4d0"
@@ -38942,7 +39847,7 @@ return {
       runemarks={
 
       },
-      points="75",
+      points="70",
       abilities={
          {
             _id="879f9846"
@@ -38981,7 +39886,7 @@ return {
       runemarks={
 
       },
-      points="80",
+      points="75",
       abilities={
          {
             _id="879f9846"
@@ -39202,7 +40107,7 @@ return {
          "fly",
          "agile"
       },
-      points="145",
+      points="135",
       abilities={
          {
             _id="879f9846"
@@ -39245,7 +40150,7 @@ return {
          "fly",
          "agile"
       },
-      points="150",
+      points="140",
       abilities={
          {
             _id="879f9846"
@@ -39482,7 +40387,7 @@ return {
          "hero",
          "trapper"
       },
-      points="195",
+      points="175",
       abilities={
          {
             _id="879f9846"
@@ -39529,7 +40434,7 @@ return {
          "hero",
          "agile"
       },
-      points="210",
+      points="200",
       abilities={
          {
             _id="879f9846"
@@ -39686,7 +40591,7 @@ return {
          "hero",
          "elite"
       },
-      points="245",
+      points="225",
       abilities={
          {
             _id="879f9846"
@@ -39732,7 +40637,7 @@ return {
          "hero",
          "elite"
       },
-      points="255",
+      points="230",
       abilities={
          {
             _id="879f9846"
@@ -39778,7 +40683,7 @@ return {
          "hero",
          "mystic"
       },
-      points="275",
+      points="255",
       abilities={
          {
             _id="879f9846"
@@ -40659,6 +41564,55 @@ return {
       base_size_y="28.5"
    },
    {
+      _id="ee5fec93",
+      name="Blood Hag",
+      warband="Daughters of Khaine",
+      subfaction="",
+      singleton="False",
+      grand_alliance="order",
+      movement="5",
+      toughness="4",
+      wounds="12",
+      weapons={
+         {
+            attacks="3",
+            dmg_crit="4",
+            dmg_hit="2",
+            max_range="2",
+            min_range="0",
+            runemark="spear",
+            strength="4"
+         },
+         {
+            attacks="2",
+            dmg_crit="2",
+            dmg_hit="2",
+            max_range="8",
+            min_range="0",
+            runemark="ranged",
+            strength="2"
+         }
+      },
+      runemarks={
+         "brute"
+      },
+      points="100",
+      abilities={
+         {
+            _id="879f9846"
+         },
+         {
+            _id="26f66ad2"
+         },
+         {
+            _id="4e213d1d"
+         },
+         {
+            _id="731d8f56"
+         }
+      }
+   },
+   {
       _id="f4bd295d",
       name="Chameleon Skink with Dartpipe",
       warband="Hunters of Huanchi",
@@ -40863,7 +41817,7 @@ return {
          "agile",
          "icon-bearer"
       },
-      points="75",
+      points="80",
       abilities={
          {
             _id="0b3e0162"
@@ -41030,7 +41984,7 @@ return {
       runemarks={
          "minion"
       },
-      points="80",
+      points="70",
       abilities={
          {
             _id="10f4fc28"
@@ -41078,7 +42032,7 @@ return {
       runemarks={
          "agile"
       },
-      points="105",
+      points="80",
       abilities={
          {
             _id="10f4fc28"
@@ -41213,7 +42167,7 @@ return {
          "hero",
          "sentience"
       },
-      points="170",
+      points="150",
       abilities={
          {
             _id="10f4fc28"
@@ -41256,7 +42210,7 @@ return {
          "fly",
          "bulwark"
       },
-      points="180",
+      points="170",
       abilities={
          {
             _id="10f4fc28"
@@ -41305,7 +42259,7 @@ return {
          "hero",
          "frenzied"
       },
-      points="185",
+      points="165",
       abilities={
          {
             _id="7c49099a"
@@ -41348,7 +42302,7 @@ return {
          "fly",
          "berserker"
       },
-      points="200",
+      points="190",
       abilities={
          {
             _id="10f4fc28"
@@ -41477,7 +42431,7 @@ return {
          "hero",
          "champion"
       },
-      points="305",
+      points="295",
       abilities={
          {
             _id="10f4fc28"
@@ -41521,7 +42475,7 @@ return {
          "hero",
          "champion"
       },
-      points="305",
+      points="295",
       abilities={
          {
             _id="10f4fc28"
@@ -41959,7 +42913,7 @@ return {
          "fly",
          "brute"
       },
-      points="180",
+      points="170",
       abilities={
          {
             _id="10f4fc28"
@@ -42003,7 +42957,7 @@ return {
          "fly",
          "terrifying"
       },
-      points="200",
+      points="180",
       abilities={
          {
             _id="10f4fc28"
@@ -44050,7 +45004,7 @@ return {
          "fly",
          "champion"
       },
-      points="280",
+      points="290",
       abilities={
          {
             _id="500bda45"
@@ -45113,7 +46067,7 @@ return {
          }
       },
       runemarks={
-
+         "grimmdron"
       },
       points="80",
       abilities={
@@ -45155,7 +46109,7 @@ return {
          }
       },
       runemarks={
-
+         "grimmdron"
       },
       points="80",
       abilities={
@@ -45197,7 +46151,7 @@ return {
          }
       },
       runemarks={
-
+         "grimmdron"
       },
       points="95",
       abilities={
@@ -45239,6 +46193,7 @@ return {
          }
       },
       runemarks={
+         "grimmdron",
          "hero",
          "brute"
       },
@@ -45249,6 +46204,9 @@ return {
          },
          {
             _id="202488ac"
+         },
+         {
+            _id="2850a2ec"
          },
          {
             _id="561c2a71"
@@ -46320,6 +47278,243 @@ return {
       base_size_y="32"
    },
    {
+      _id="1e4b02f9",
+      name="Vanari Lord Regent",
+      warband="Lumineth Realm-lords",
+      subfaction="",
+      singleton="False",
+      grand_alliance="order",
+      movement="5",
+      toughness="4",
+      wounds="20",
+      weapons={
+         {
+            attacks="4",
+            dmg_crit="5",
+            dmg_hit="2",
+            max_range="1",
+            min_range="0",
+            runemark="sword",
+            strength="4"
+         }
+      },
+      runemarks={
+         "hero",
+         "icon-bearer"
+      },
+      points="220",
+      abilities={
+         {
+            _id="f9a0b0b3"
+         },
+         {
+            _id="0992d6ea"
+         }
+      },
+      base_size_x="52",
+      base_size_y="90"
+   },
+   {
+      _id="0789dc62",
+      name="Thyrielle, the Howling Gale",
+      warband="Lumineth Realm-lords",
+      subfaction="Thyrielle's Zephyrites",
+      singleton="True",
+      grand_alliance="order",
+      movement="5",
+      toughness="3",
+      wounds="20",
+      weapons={
+         {
+            attacks="2",
+            dmg_crit="3",
+            dmg_hit="1",
+            max_range="1",
+            min_range="0",
+            runemark="unarmed",
+            strength="3"
+         },
+         {
+            attacks="2",
+            dmg_crit="6",
+            dmg_hit="3",
+            max_range="7",
+            min_range="3",
+            runemark="blast",
+            strength="3"
+         }
+      },
+      runemarks={
+         "ferocious",
+         "icon-bearer"
+      },
+      points="135",
+      abilities={
+         {
+            _id="f9a0b0b3"
+         },
+         {
+            _id="6d86d345"
+         },
+         {
+            _id="efc5a770"
+         },
+         {
+            _id="5726c4f7"
+         },
+         {
+            _id="ce85cc23"
+         },
+         {
+            _id="08080228"
+         }
+      }
+   },
+   {
+      _id="5bed951f",
+      name="Orieth the Guided",
+      warband="Lumineth Realm-lords",
+      subfaction="Thyrielle's Zephyrites",
+      singleton="True",
+      grand_alliance="order",
+      movement="5",
+      toughness="3",
+      wounds="12",
+      weapons={
+         {
+            attacks="2",
+            dmg_crit="3",
+            dmg_hit="1",
+            max_range="1",
+            min_range="0",
+            runemark="unarmed",
+            strength="3"
+         },
+         {
+            attacks="2",
+            dmg_crit="4",
+            dmg_hit="2",
+            max_range="15",
+            min_range="3",
+            runemark="ranged",
+            strength="4"
+         }
+      },
+      runemarks={
+         "ferocious"
+      },
+      points="115",
+      abilities={
+         {
+            _id="f9a0b0b3"
+         },
+         {
+            _id="6d86d345"
+         },
+         {
+            _id="efc5a770"
+         },
+         {
+            _id="5726c4f7"
+         },
+         {
+            _id="08080228"
+         }
+      }
+   },
+   {
+      _id="d12c6b71",
+      name="Sirikith the Seeker",
+      warband="Lumineth Realm-lords",
+      subfaction="Thyrielle's Zephyrites",
+      singleton="True",
+      grand_alliance="order",
+      movement="5",
+      toughness="3",
+      wounds="12",
+      weapons={
+         {
+            attacks="3",
+            dmg_crit="4",
+            dmg_hit="2",
+            max_range="2",
+            min_range="0",
+            runemark="spear",
+            strength="3"
+         }
+      },
+      runemarks={
+
+      },
+      points="95",
+      abilities={
+         {
+            _id="f9a0b0b3"
+         },
+         {
+            _id="6d86d345"
+         },
+         {
+            _id="5726c4f7"
+         },
+         {
+            _id="08080228"
+         }
+      }
+   },
+   {
+      _id="d13efea4",
+      name="Anara of the Unseen Path",
+      warband="Lumineth Realm-lords",
+      subfaction="Thyrielle's Zephyrites",
+      singleton="True",
+      grand_alliance="order",
+      movement="5",
+      toughness="3",
+      wounds="12",
+      weapons={
+         {
+            attacks="2",
+            dmg_crit="3",
+            dmg_hit="1",
+            max_range="1",
+            min_range="0",
+            runemark="unarmed",
+            strength="3"
+         },
+         {
+            attacks="2",
+            dmg_crit="4",
+            dmg_hit="2",
+            max_range="15",
+            min_range="3",
+            runemark="ranged",
+            strength="4"
+         }
+      },
+      runemarks={
+         "ferocious"
+      },
+      points="115",
+      abilities={
+         {
+            _id="f9a0b0b3"
+         },
+         {
+            _id="6d86d345"
+         },
+         {
+            _id="efc5a770"
+         },
+         {
+            _id="5726c4f7"
+         },
+         {
+            _id="08080228"
+         }
+      }
+   },
+   {
       _id="15bedde9",
       name="War Hydra",
       warband="order",
@@ -46544,7 +47739,7 @@ return {
       runemarks={
          "warrior"
       },
-      points="95",
+      points="80",
       abilities={
          {
             _id="f223520e"
@@ -46817,7 +48012,7 @@ return {
          "bulwark",
          "warrior"
       },
-      points="220",
+      points="210",
       abilities={
          {
             _id="f223520e"
@@ -46971,10 +48166,10 @@ return {
       },
       runemarks={
          "hero",
-         "berserker",
+         "frenzied",
          "warrior"
       },
-      points="135",
+      points="125",
       abilities={
          {
             _id="f223520e"
@@ -46984,6 +48179,9 @@ return {
          },
          {
             _id="928b8ab0"
+         },
+         {
+            _id="2af77b18"
          }
       },
       base_size_x="28.5",
@@ -49113,7 +50311,7 @@ return {
          "hero",
          "mystic"
       },
-      points="265",
+      points="275",
       abilities={
          {
             _id="7e0c051b"
@@ -49578,7 +50776,7 @@ return {
          "hero",
          "champion"
       },
-      points="160",
+      points="155",
       abilities={
          {
             _id="3a2c183b"
@@ -49621,7 +50819,7 @@ return {
          "hero",
          "destroyer"
       },
-      points="165",
+      points="160",
       abilities={
          {
             _id="3a2c183b"
@@ -49664,7 +50862,7 @@ return {
          "hero",
          "destroyer"
       },
-      points="165",
+      points="160",
       abilities={
          {
             _id="3a2c183b"
@@ -49759,7 +50957,7 @@ return {
          "hero",
          "priest"
       },
-      points="165",
+      points="160",
       abilities={
          {
             _id="3a2c183b"
@@ -49802,7 +51000,7 @@ return {
          "hero",
          "warrior"
       },
-      points="170",
+      points="165",
       abilities={
          {
             _id="3a2c183b"
@@ -49844,7 +51042,7 @@ return {
       runemarks={
          "hero"
       },
-      points="170",
+      points="165",
       abilities={
          {
             _id="3a2c183b"
@@ -50071,7 +51269,7 @@ return {
          "hero",
          "mystic"
       },
-      points="190",
+      points="180",
       abilities={
          {
             _id="7fb58601"
@@ -50110,7 +51308,7 @@ return {
       runemarks={
          "beast"
       },
-      points="60",
+      points="65",
       abilities={
          {
             _id="7fb58601"
@@ -50267,7 +51465,7 @@ return {
       runemarks={
          "beast"
       },
-      points="115",
+      points="90",
       abilities={
          {
             _id="17c7c7d4"
@@ -50384,7 +51582,7 @@ return {
       runemarks={
          "mystic"
       },
-      points="150",
+      points="140",
       abilities={
          {
             _id="17c7c7d4"
@@ -50505,7 +51703,7 @@ return {
       runemarks={
 
       },
-      points="170",
+      points="150",
       abilities={
          {
             _id="17c7c7d4"
@@ -50922,7 +52120,7 @@ return {
          "hero",
          "brute"
       },
-      points="210",
+      points="190",
       abilities={
          {
             _id="17c7c7d4"
@@ -50965,7 +52163,7 @@ return {
          "hero",
          "brute"
       },
-      points="220",
+      points="200",
       abilities={
          {
             _id="17c7c7d4"
@@ -51464,7 +52662,7 @@ return {
       grand_alliance="order",
       movement="6",
       name="Gryph-Hound",
-      points="115",
+      points="90",
       runemarks={
          "beast"
       },
@@ -52413,7 +53611,7 @@ return {
       grand_alliance="order",
       movement="12",
       name="Taros",
-      points="115",
+      points="80",
       runemarks={
          "beast",
          "fly"
@@ -52595,7 +53793,8 @@ return {
       points="175",
       runemarks={
          "hero",
-         "ferocious"
+         "ferocious",
+         "Stormcast Eternals Questor Soulsworn"
       },
       toughness="5",
       warband="Stormcast Eternals Thunderstrike Stormcast",
@@ -52612,6 +53811,15 @@ return {
       },
       wounds="25",
       abilities={
+         {
+            _id="3a2c183b"
+         },
+         {
+            _id="5b24ebcb"
+         },
+         {
+            _id="838252a4"
+         },
          {
             _id="e3826ee2"
          },
@@ -53275,7 +54483,7 @@ return {
          "fly",
          "scout"
       },
-      points="115",
+      points="80",
       abilities={
          {
             _id="c5955d4a"
@@ -53314,7 +54522,7 @@ return {
       runemarks={
          "beast"
       },
-      points="115",
+      points="90",
       abilities={
          {
             _id="c5955d4a"
@@ -53800,7 +55008,7 @@ return {
          "hero",
          "berserker"
       },
-      points="260",
+      points="255",
       abilities={
          {
             _id="be5f2527"
@@ -54346,7 +55554,7 @@ return {
       runemarks={
          "beast"
       },
-      points="115",
+      points="90",
       abilities={
          {
             _id="6641bbd3"
@@ -54666,7 +55874,7 @@ return {
       runemarks={
          "warrior"
       },
-      points="155",
+      points="150",
       abilities={
          {
             _id="6641bbd3"
@@ -55136,7 +56344,7 @@ return {
          "hero",
          "bulwark"
       },
-      points="190",
+      points="175",
       abilities={
          {
             _id="6641bbd3"
@@ -57732,6 +58940,56 @@ return {
       },
       base_size_x="27",
       base_size_y="50"
+   },
+   {
+      _id="f3eb56e2",
+      name="Grove Guardian",
+      warband="Sylvaneth",
+      subfaction="",
+      singleton="False",
+      grand_alliance="order",
+      movement="3",
+      toughness="3",
+      wounds="30",
+      weapons={
+         {
+            attacks="2",
+            dmg_crit="3",
+            dmg_hit="1",
+            max_range="1",
+            min_range="0",
+            runemark="scythe",
+            strength="3"
+         },
+         {
+            attacks="3",
+            dmg_crit="7",
+            dmg_hit="3",
+            max_range="7",
+            min_range="3",
+            runemark="blast",
+            strength="3"
+         }
+      },
+      runemarks={
+         "hero",
+         "priest"
+      },
+      points="190",
+      abilities={
+         {
+            _id="7eef6cb9"
+         },
+         {
+            _id="88c6da2f"
+         },
+         {
+            _id="4f03b091"
+         },
+         {
+            _id="5000bbd4"
+         }
+      }
    },
    {
       _id="w82oy9ke",
